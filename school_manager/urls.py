@@ -1,7 +1,11 @@
 from django.contrib import admin
 from django.urls import path, include
+from django.shortcuts import redirect
 
 urlpatterns = [
+    # Root route → redirect to portal
+    path('', lambda request: redirect('portal/', permanent=False)),
+
     # Django Admin
     path("admin/", admin.site.urls),
 
