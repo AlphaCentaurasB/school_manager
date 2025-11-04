@@ -23,13 +23,13 @@ SECRET_KEY = os.getenv(
 # ⚠️ When deploying live, set DEBUG=False in environment variables
 DEBUG = os.getenv("DEBUG", "False").lower() == "true"
 
-ALLOWED_HOSTS = [
-    "127.0.0.1",
-    "localhost",
-    "yourapp.onrender.com",   # ✅ Replace with your Render or live domain
-    "yourdomain.com",         # ✅ Replace with your custom domain if any
-]
 
+ALLOWED_HOSTS = ['localhost', '127.0.0.1']
+RENDER_EXTERNAL_HOSTNAME = os.environ.get('RENDER_EXTERNAL_HOSTNAME')
+if RENDER_EXTERNAL_HOSTNAME:
+    ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
+else:
+    ALLOWED_HOSTS.append('*')
 # ---------------------------------------------------------------------
 # INSTALLED APPS
 # ---------------------------------------------------------------------
