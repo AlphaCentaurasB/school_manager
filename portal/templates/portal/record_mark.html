@@ -1,0 +1,29 @@
+<h2>Record Student Marks</h2>
+<form method="post">
+  {% csrf_token %}
+  <label>Student:</label>
+  <select name="student">
+    {% for s in students %}
+      <option value="{{ s.id }}">{{ s.user.username }} - {{ s.admission_number }}</option>
+    {% endfor %}
+  </select><br>
+
+  <label>Subject:</label>
+  <select name="subject">
+    {% for sub in subjects %}
+      <option value="{{ sub.id }}">{{ sub.name }}</option>
+    {% endfor %}
+  </select><br>
+
+  <label>Term:</label>
+  <select name="term">
+    {% for t in terms %}
+      <option value="{{ t.id }}">{{ t.name }}</option>
+    {% endfor %}
+  </select><br>
+
+  <label>Score:</label>
+  <input type="number" name="score" required><br>
+
+  <button type="submit">Save</button>
+</form>

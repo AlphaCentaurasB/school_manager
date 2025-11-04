@@ -1,0 +1,50 @@
+<h2>Welcome, {{ request.user.username }} (Student)</h2>
+
+<h3>📘 Academic Marks</h3>
+{% if marks %}
+  <table border="1">
+    <tr>
+      <th>Subject</th>
+      <th>Term</th>
+      <th>Score</th>
+      <th>Graded By</th>
+    </tr>
+    {% for mark in marks %}
+    <tr>
+      <td>{{ mark.subject.name }}</td>
+      <td>{{ mark.term.name }}</td>
+      <td>{{ mark.score }}</td>
+      <td>{{ mark.teacher.user.username }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+{% else %}
+  <p>No marks recorded yet.</p>
+{% endif %}
+
+<h3>📅 Attendance Records</h3>
+{% if attendance %}
+  <table border="1">
+    <tr>
+      <th>Date</th>
+      <th>Term</th>
+      <th>Status</th>
+      <th>Recorded By</th>
+    </tr>
+    {% for record in attendance %}
+    <tr>
+      <td>{{ record.date }}</td>
+      <td>{{ record.term.name }}</td>
+      <td>{{ record.status }}</td>
+      <td>{{ record.recorded_by.username }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+{% else %}
+  <p>No attendance records found.</p>
+{% endif %}
+
+<h3>💰 Fee Balance</h3>
+<p>Your current fee balance is: <strong>{{ fee_balance }}</strong></p>
+
+<a href="{% url 'logout' %}">Logout</a>

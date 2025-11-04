@@ -1,0 +1,26 @@
+<h2>Record Student Attendance</h2>
+<form method="post">
+  {% csrf_token %}
+  <label>Student:</label>
+  <select name="student">
+    {% for s in students %}
+      <option value="{{ s.id }}">{{ s.user.username }} - {{ s.admission_number }}</option>
+    {% endfor %}
+  </select><br>
+
+  <label>Term:</label>
+  <select name="term">
+    {% for t in terms %}
+      <option value="{{ t.id }}">{{ t.name }}</option>
+    {% endfor %}
+  </select><br>
+
+  <label>Status:</label>
+  <select name="status">
+    <option value="Present">Present</option>
+    <option value="Absent">Absent</option>
+    <option value="Late">Late</option>
+  </select><br>
+
+  <button type="submit">Save</button>
+</form>
