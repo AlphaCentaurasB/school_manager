@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Accountant Dashboard </title>
+  <title>Accountant Dashboard</title>
 
   <!-- Bootstrap, Icons & DataTables -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -12,52 +12,209 @@
   <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/dataTables.bootstrap5.min.css">
 
   <style>
-    body { background-color: #f8f9fa; }
-    .card h6 { color: #6c757d; }
-    .table td, .table th { vertical-align: middle !important; }
-    canvas { background-color: #fff; border-radius: 8px; padding: 10px; }
-  </style>
+
+/* ===========================================================
+   DEEP AQUA-BLUE (TYPE-1) — 45% DEEPER VERSION
+   Applied on your original theme, no structural changes
+   =========================================================== */
+
+:root{
+  --brand-1:#007b8c;   /* deeper aqua (was #00B6C7) */
+  --brand-2:#005fcc;   /* deeper blue (was #007BFF) */
+  --brand-3:#0fae80;   /* deeper teal-mint (was #12D6A7) */
+  --ink-1:#072032;     
+  --ink-2:#27445a;     
+  --paper:#e1f5f7;     /* light aqua-blue background */
+  --card-bg: rgba(255,255,255,0.86);
+  --glass: blur(6px) saturate(140%);
+  --ring: 0 0 0 .25rem rgba(0,123,140,.28);
+}
+
+/* Page background (slightly aqua-blue) */
+body{
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(140, 0, 128, 0.603), transparent 10%),
+    radial-gradient(1000px 600px at 110% 10%, rgba(7, 204, 0, 0.18), transparent 10%),
+    linear-gradient(180deg, #f0fff600, var(--paper));
+  min-height:100vh;
+  color:var(--ink-1);
+}
+
+/* Navbar */
+.navbar{
+  background: linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  box-shadow: 0 8px 18px rgba(0,0,0,.08);
+}
+.navbar-brand{
+  font-weight:800;
+  letter-spacing:.6px;
+  display:flex; align-items:center; gap:.5rem;
+}
+.navbar .nav-link, .navbar .btn{
+  color:#fff !important;
+}
+
+/* Navigation pill buttons – deeper blue-green */
+.nav-pill-btn{
+  background: linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  border: 0;
+  color: #fff !important;
+  border-radius: 999px;
+  padding:.45rem .9rem;
+  font-weight:600;
+  box-shadow: 0 6px 18px rgba(88, 0, 204, 0.32);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.nav-pill-btn:hover{
+  transform: translateY(-1px);
+  box-shadow:0 10px 22px rgba(0,95,204,.42);
+}
+
+/* Filters block – 45% deeper */
+.filter-card{
+  background: linear-gradient(135deg,
+              rgba(0,123,140,.16),
+              rgba(34, 204, 0, 0.2));
+  backdrop-filter: var(--glass);
+  border: 1px solid rgba(0,95,204,.32);
+  box-shadow: 0 12px 24px rgba(0,60,120,.16);
+  border-radius: 16px;
+}
+
+/* Input elements */
+.input-group>.input-group-text{
+  background:linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  color:#fff;
+  border:0;
+}
+.form-select, .form-control{
+  border-radius:12px;
+  background:#e7f8fa;
+  border:1px solid rgba(0,95,204,.35);
+  color:#072032;
+}
+.form-select:focus, .form-control:focus{
+  box-shadow: var(--ring);
+  border-color: var(--brand-1);
+}
+
+/* Summary Cards – 45% deeper aqua-blue */
+.glass-card{
+  background: linear-gradient(135deg,
+              rgba(0, 84, 140, 0.473),
+              rgba(0,95,204,.30));
+  backdrop-filter:var(--glass);
+  border:1px solid rgba(0,95,204,.38);
+  border-radius:18px;
+  box-shadow:0 14px 32px rgba(0,60,120,.22);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.glass-card:hover{
+  transform: translateY(-2px);
+  box-shadow:0 18px 38px rgba(0,60,120,.32);
+}
+.card h6{ color:var(--ink-2); font-weight:600; letter-spacing:.3px }
+.metric-big{ font-weight:800; letter-spacing:.4px; color:#052033 }
+
+/* Buttons */
+.btn-gradient{
+  background: linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  border:0; color:#fff;
+  box-shadow:0 8px 18px rgba(0,95,204,.24);
+}
+.btn-gradient:hover{ filter:brightness(1.05); color:#fff; }
+
+/* Charts canvas – deeper blue-green */
+canvas{
+  background: linear-gradient(135deg,
+              rgba(0,123,140,.22),
+              rgba(0,95,204,.26));
+  backdrop-filter:var(--glass);
+  border-radius:16px; padding:12px;
+  border:1px solid rgba(0,95,204,.34);
+  box-shadow:0 12px 28px rgba(0,60,120,.20);
+}
+
+/* DataTable theming */
+.table-wrap{
+  background:var(--card-bg);
+  backdrop-filter:var(--glass);
+  border:1px solid rgba(0,95,204,.28);
+  border-radius:18px;
+  padding:12px;
+  box-shadow:0 12px 24px rgba(0,40,90,.14);
+}
+table.dataTable{
+  border-collapse:separate; border-spacing:0;
+  overflow:hidden; border-radius:12px;
+}
+.dataTables_wrapper .dataTables_filter input{
+  border-radius:12px !important;
+  border:1px solid #8ec7ff !important;
+}
+thead.table-primary{
+  --bs-table-bg: linear-gradient(90deg,
+                    rgba(0,123,140,.22),
+                    rgba(0,95,204,.28));
+  --bs-table-color: #09314e;
+  border-bottom:2px solid rgba(0,95,204,.38);
+}
+tbody tr:nth-child(odd){ background: rgba(0,0,0,.022); }
+tbody tr:hover{ background: rgba(0,123,140,.10) !important; }
+.table td, .table th{ vertical-align:middle !important; }
+
+/* Section headings */
+.page-title{
+  font-weight:800; letter-spacing:.4px;
+  display:flex; align-items:center; gap:.6rem;
+}
+.page-title i{ color:var(--brand-1); }
+
+</style>
+
+
 </head>
 <body>
 
-<!-- ============================================================
-     NAVBAR
-============================================================ -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<!-- ========================= NAVBAR ========================= -->
+<nav class="navbar navbar-expand-lg navbar-dark">
   <div class="container-fluid">
-    <a class="navbar-brand fw-bold" href="#">Accountant Portal</a>
+    <a class="navbar-brand" href="{% url 'accountant_dashboard' %}">
+      <img src="{% static 'img/school_logo.svg' %}" alt="" height="24">
+      GRAND OAK ACADEMY
+    </a>
 
-    <!-- Toggler for mobile view -->
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
       aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
 
-    <!-- Navigation Links -->
     <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-      <ul class="navbar-nav align-items-center">
+      <ul class="navbar-nav align-items-center gap-2">
         <li class="nav-item">
-          <a class="nav-link text-white" href="{% url 'accountant_dashboard' %}">
+          <a class="nav-pill-btn d-inline-flex align-items-center" href="{% url 'accountant_dashboard' %}">
             <i class="bi bi-speedometer2 me-1"></i> Dashboard
           </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link text-white" href="{% url 'record_payment' %}">
+          <a class="nav-pill-btn d-inline-flex align-items-center" href="{% url 'record_payment' %}">
             <i class="bi bi-cash-coin me-1"></i> Record Payment
           </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link text-white" href="{% url 'record_payment_auto' %}">
-            <i class="bi bi-magic me-1"></i> Record Payment (Auto)
+          <a class="nav-pill-btn d-inline-flex align-items-center" href="{% url 'record_payment_auto' %}">
+            <i class="bi bi-magic me-1"></i> Auto Record
           </a>
         </li>
+        <!-- 🚀 moved here and styled to match -->
         <li class="nav-item">
-          <a class="nav-link text-white" href="{% url 'modify_payment' %}">
-            <i class="bi bi-clock-history me-1"></i> Payment History
+          <a class="nav-pill-btn d-inline-flex align-items-center" href="{% url 'modify_payment' %}">
+            <i class="bi bi-pencil-square me-1"></i> Modify Student Payment
           </a>
         </li>
+
         <li class="nav-item ms-2">
-          <a class="btn btn-danger btn-sm" href="{% url 'logout' %}">
+          <a class="btn btn-outline-light btn-sm d-inline-flex align-items-center" href="{% url 'logout' %}">
             <i class="bi bi-box-arrow-right me-1"></i> Logout
           </a>
         </li>
@@ -66,82 +223,76 @@
   </div>
 </nav>
 
-
-<!-- ============================================================
-     MAIN CONTENT
-============================================================ -->
+<!-- ========================= MAIN ========================= -->
 <div class="container my-4">
 
-  <!-- Dashboard header with filters -->
+  <!-- Header + Filters -->
   <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap">
-    <h3 class="text-primary fw-bold mb-2 mb-md-0">Accountant Dashboard</h3>
+    <h3 class="page-title mb-2 mb-md-0">
+      <i class="bi bi-wallet2"></i> Accountant Dashboard
+    </h3>
 
-    <div class="d-flex align-items-center gap-2 flex-wrap">
-      <div class="input-group input-group-sm">
-        <span class="input-group-text bg-primary text-white">
-          <i class="bi bi-funnel"></i>
-        </span>
-        <select id="gradeFilter" class="form-select">
-          <option value="">All Grades</option>
-          {% for g in classrooms %}
-            <option value="{{ g.id }}">{{ g.name }}</option>
-          {% endfor %}
-        </select>
-        <select id="feeTypeFilter" class="form-select">
-          <option value="false">Compulsory Fees</option>
-          <option value="true">Optional Fees</option>
-        </select>
+    <div class="filter-card p-2">
+      <div class="d-flex align-items-center gap-2 flex-wrap">
+        <div class="input-group input-group-sm">
+          <span class="input-group-text"><i class="bi bi-funnel"></i></span>
+          <select id="gradeFilter" class="form-select">
+            <option value="">All Grades</option>
+            {% for g in classrooms %}
+              <option value="{{ g.id }}">{{ g.name }}</option>
+            {% endfor %}
+          </select>
+          <select id="feeTypeFilter" class="form-select">
+            <option value="false">Compulsory Fees</option>
+            <option value="true">Optional Fees</option>
+          </select>
+        </div>
+        <button class="btn btn-gradient btn-sm d-flex align-items-center" id="applyFiltersBtn" type="button">
+          <i class="bi bi-sliders me-1"></i> Apply Filters
+        </button>
       </div>
-
-      <a href="{% url 'modify_payment' %}" class="btn btn-outline-warning btn-sm d-flex align-items-center">
-        <i class="bi bi-pencil-square me-1"></i> Modify Student Payment
-      </a>
     </div>
   </div>
 
   <p class="text-muted" id="lastUpdated">Loading live data...</p>
 
-  <!-- ============================================================
-       SUMMARY CARDS
-  ============================================================ -->
-  <div class="row text-center" id="summaryCards">
-    <div class="col-md-3 mb-3">
-      <div class="card border-info shadow-sm">
+  <!-- Summary Cards -->
+  <div class="row g-3 text-center">
+    <div class="col-md-3">
+      <div class="card glass-card h-100">
         <div class="card-body">
-          <h6>Total Fees Payable</h6>
-          <h5 id="totalDue">--</h5>
+          <div class="text-muted mb-1"><i class="bi bi-cash-stack me-1"></i>Total Fees Payable</div>
+          <div class="metric-big fs-4" id="totalDue">--</div>
         </div>
       </div>
     </div>
-    <div class="col-md-3 mb-3">
-      <div class="card border-success shadow-sm">
+    <div class="col-md-3">
+      <div class="card glass-card h-100">
         <div class="card-body">
-          <h6>Total Paid</h6>
-          <h5 id="totalPaid">--</h5>
+          <div class="text-muted mb-1"><i class="bi bi-check2-circle me-1"></i>Total Paid</div>
+          <div class="metric-big fs-4" id="totalPaid">--</div>
         </div>
       </div>
     </div>
-    <div class="col-md-3 mb-3">
-      <div class="card border-danger shadow-sm">
+    <div class="col-md-3">
+      <div class="card glass-card h-100">
         <div class="card-body">
-          <h6>Pending Fees</h6>
-          <h5 id="pending">--</h5>
+          <div class="text-muted mb-1"><i class="bi bi-hourglass-split me-1"></i>Pending Fees</div>
+          <div class="metric-big fs-4" id="pending">--</div>
         </div>
       </div>
     </div>
-    <div class="col-md-3 mb-3">
-      <div class="card border-warning shadow-sm">
+    <div class="col-md-3">
+      <div class="card glass-card h-100">
         <div class="card-body">
-          <h6>% Cleared</h6>
-          <h5 id="percentCleared">--</h5>
+          <div class="text-muted mb-1"><i class="bi bi-pie-chart me-1"></i>% Cleared</div>
+          <div class="metric-big fs-4" id="percentCleared">--</div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ============================================================
-       CHARTS
-  ============================================================ -->
+  <!-- Charts -->
   <div class="row mt-4 g-4">
     <div class="col-md-6">
       <h6 class="text-secondary text-center mb-2">Fees by Type</h6>
@@ -153,51 +304,45 @@
     </div>
   </div>
 
-  <!-- ============================================================
-       STUDENT TABLE
-  ============================================================ -->
+  <!-- Student Table -->
   <hr class="my-4">
   <div class="d-flex justify-content-between align-items-center mb-2">
-    <h5 class="text-secondary">Student Fee Summary</h5>
+    <h5 class="text-secondary d-flex align-items-center gap-2">
+      <i class="bi bi-people"></i> Student Fee Summary
+    </h5>
     <input type="text" id="studentSearch" class="form-control form-control-sm w-auto" placeholder="Search name or admission number">
   </div>
 
-  <div class="table-responsive">
-    <table id="studentTable" class="table table-striped table-bordered">
-      <thead class="table-primary align-middle text-center">
-        <tr>
-          <th rowspan="2">Name</th>
-          <th rowspan="2">Admission #</th>
-          <th rowspan="2">Classroom</th>
-          <th colspan="2">Total Due</th>
-          <th colspan="2">Balance</th>
-          <th colspan="2">% Paid</th>
-          <th rowspan="2">Action</th>
-        </tr>
-        <tr>
-          <th>Compulsory</th>
-          <th>Optional</th>
-          <th>Compulsory</th>
-          <th>Optional</th>
-          <th>Compulsory</th>
-          <th>Optional</th>
-        </tr>
-      </thead>
-      <tbody></tbody>
-    </table>
-  </div>
-
-  <div class="mt-4 text-center">
-    <a href="{% url 'accountant_dashboard' %}" class="btn btn-outline-primary">
-      ← Back to Dashboard
-    </a>
+  <div class="table-wrap">
+    <div class="table-responsive">
+      <table id="studentTable" class="table table-striped table-bordered align-middle">
+        <thead class="table-primary text-center">
+          <tr>
+            <th rowspan="2">Name</th>
+            <th rowspan="2">Admission #</th>
+            <th rowspan="2">Classroom</th>
+            <th colspan="2">Total Due</th>
+            <th colspan="2">Balance</th>
+            <th colspan="2">% Paid</th>
+            <th rowspan="2">Action</th>
+          </tr>
+          <tr>
+            <th>Compulsory</th>
+            <th>Optional</th>
+            <th>Compulsory</th>
+            <th>Optional</th>
+            <th>Compulsory</th>
+            <th>Optional</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
   </div>
 
 </div>
 
-<!-- ============================================================
-     SCRIPTS
-============================================================ -->
+<!-- Scripts -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
@@ -205,12 +350,13 @@
 <script src="https://cdn.datatables.net/1.13.4/js/dataTables.bootstrap5.min.js"></script>
 
 <script>
-$(document).ready(function() {
+$(function() {
   let studentTable = $('#studentTable').DataTable({
     columnDefs: [
-      { targets: [3,4,5,6,7,8], className: 'text-end' }, // align numeric cols
+      { targets: [3,4,5,6,7,8], className: 'text-end' },
       { targets: [9], orderable: false }
-    ]
+    ],
+    pageLength: 10
   });
   let feeTypeChart, gradeChart;
 
@@ -219,54 +365,52 @@ $(document).ready(function() {
     const showOptional = $('#feeTypeFilter').val();
 
     $.getJSON("{% url 'get_dashboard_data' %}", { grade_id: gradeId, optional: showOptional }, function(data) {
-      // --- Summary ---
+      // Summary
       $('#totalDue').text('KSh ' + data.summary.total_due.toLocaleString());
       $('#totalPaid').text('KSh ' + data.summary.total_paid.toLocaleString());
       $('#pending').text('KSh ' + data.summary.pending.toLocaleString());
       $('#percentCleared').text(data.summary.percent_cleared + '%');
       $('#lastUpdated').text('Last updated: ' + new Date().toLocaleString());
 
-      // --- Fee Type Chart ---
-      const feeTypeCtx = document.getElementById('feeTypeChart').getContext('2d');
+      // Fee Type Chart
       const typeLabels = data.fee_by_type.map(f => f.fee_type__name || f.name);
       const typeDue = data.fee_by_type.map(f => f.total_due);
       const typePaid = data.fee_by_type.map(f => f.total_paid);
       if (feeTypeChart) feeTypeChart.destroy();
-      feeTypeChart = new Chart(feeTypeCtx, {
+      feeTypeChart = new Chart(document.getElementById('feeTypeChart'), {
         type: 'bar',
         data: {
           labels: typeLabels,
           datasets: [
-            { label: 'Total', data: typeDue, backgroundColor: '#6c757d' },
-            { label: 'Paid', data: typePaid, backgroundColor: '#0d6efd' }
+            { label: 'Total', data: typeDue, backgroundColor: '#7fb8ff' },
+            { label: 'Paid', data: typePaid, backgroundColor: '#26c6da' }
           ]
         },
         options: { responsive: true, plugins: { legend: { position: 'top' } } }
       });
 
-      // --- Grade Chart ---
-      const gradeCtx = document.getElementById('gradeChart').getContext('2d');
+      // Grade Chart
       const gradeLabels = data.grade_by_class.map(g => g.student__classroom__name || g.name);
       const gradeDue = data.grade_by_class.map(g => g.total_due);
       const gradePaid = data.grade_by_class.map(g => g.total_paid);
       if (gradeChart) gradeChart.destroy();
-      gradeChart = new Chart(gradeCtx, {
+      gradeChart = new Chart(document.getElementById('gradeChart'), {
         type: 'bar',
         data: {
           labels: gradeLabels,
           datasets: [
-            { label: 'Total', data: gradeDue, backgroundColor: '#6c757d' },
-            { label: 'Paid', data: gradePaid, backgroundColor: '#198754' }
+            { label: 'Total', data: gradeDue, backgroundColor: '#7fb8ff' },
+            { label: 'Paid', data: gradePaid, backgroundColor: '#34d399' }
           ]
         },
         options: { responsive: true, plugins: { legend: { position: 'top' } } }
       });
 
-      // --- Student Table ---
+      // Table
       studentTable.clear();
       data.students.forEach(s => {
         const link = `<a href="{% url 'student_fee_detail' 0 %}`.replace('0', s.id) +
-                     `" class="btn btn-sm btn-outline-primary">View</a>`;
+                     `" class="btn btn-outline-gradient btn-sm">View</a>`;
         studentTable.row.add([
           s.name,
           s.admission_number,
@@ -284,15 +428,12 @@ $(document).ready(function() {
     });
   }
 
-  $('#studentSearch').on('keyup', function() {
-    studentTable.search(this.value).draw();
-  });
-
+  // Wire up filters + initial load
+  $('#applyFiltersBtn').on('click', loadDashboardData);
   $('#gradeFilter, #feeTypeFilter').on('change', loadDashboardData);
-
+  $('#studentSearch').on('keyup', function(){ studentTable.search(this.value).draw(); });
   loadDashboardData();
 });
 </script>
-
 </body>
 </html>
