@@ -18,6 +18,9 @@ urlpatterns = [
     path("payment-history/<int:student_id>/", views.payment_history, name="payment_history"),
     path("payment/edit/<int:payment_id>/", views.edit_payment, name="edit_payment"),
     path("payment/delete/<int:payment_id>/", views.delete_payment, name="delete_payment"),
+    path("get-student-balance/", views.get_student_balance, name="get_student_balance"),
+    
+
 
     # Fee details & grade summaries (kept for backward compatibility)
     path("student/<int:student_id>/", views.student_fee_detail, name="student_fee_detail"),

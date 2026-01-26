@@ -1,0 +1,166 @@
+<!-- ================================ -->
+<!-- timetable/templates/timetable/admin_home.html (FULL) -->
+<!-- ================================ -->
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="mb-4">Timetable Management</h2>
+
+<h4>Classes</h4>
+<ul>
+  {% for c in classes %}
+    <li>
+      <a href="{% url 'configure_classroom' c.id %}">{{ c.name }}</a>
+    </li>
+  {% endfor %}
+</ul>
+
+<h4>Terms</h4>
+<ul>
+  {% for t in terms %}
+    <li>{{ t }}</li>
+  {% endfor %}
+</ul>
+{% endblock %}
+
+
+<!-- ================================ -->
+<!-- timetable/templates/timetable/configure_classroom.html (FULL) -->
+<!-- ================================ -->
+{% extends 'base.html' %}
+{% block content %}
+<h2>Configure {{ classroom.name }}</h2>
+<hr>
+
+<h4>Lesson Duration</h4>
+<form method="post">
+  {% csrf_token %}
+  {{ duration_form.as_p }}
+  <button class="btn btn-primary" name="_duration">Save Lesson Duration</button>
+</form>
+
+<hr>
+<h4>Daily Schedules</h4>
+{% for label, df in day_forms %}
+  <h5>{{ label }}</h5>
+  <form method="post">
+    {% csrf_token %}
+    {{ df.as_p }}
+    <button class="btn btn-secondary" name="_day_{{ forloop.counter0 }}">Save {{ label }}</button>
+  </form>
+  <hr>
+{% endfor %}
+
+<h4>Subject Weekly Requirements</h4>
+<form method="post">
+  {% csrf_token %}
+  {{ req_form.as_p }}
+  <button class="btn btn-success" name="_add_req">Add Subject Requirement</button>
+</form>
+
+<h5 class="mt-4">Existing Requirements</h5>
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th>Subject</th>
+      <th>Lessons/Week</th>
+      <th>Allow Double</th>
+      <th>Priority</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for r in requirements %}
+      <tr>
+        <td>{{ r.subject.name }}</td>
+        <td>{{ r.lessons_per_week }}</td>
+        <td>{{ r.allow_double }}</td>
+        <td>{{ r.priority }}</td>
+      </tr>
+    {% empty %}
+      <tr><td colspan="4">No requirements added yet.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
+
+
+<!-- ================================ -->
+<!-- timetable/templates/timetable/view_class_timetable.html (FULL) -->
+<!-- ================================ -->
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ classroom.name }} — Timetable ({{ term }})</h2>
+<hr>
+
+<table class="table table-bordered table-striped text-center">
+  <thead>
+    <tr>
+      <th>Day</th>
+      {% for s in slots|slice:"0:1" %}{% for i in slots %}{% break %}{% endfor %}{% endfor %}
+      {% for d, label in days %}
+      {% endfor %}
+    </tr>
+  </thead>
+  <tbody>
+    {% for d, label in days %}
+      <tr>
+        <th>{{ label }}</th>
+        {% for idx, lesson in grid.d.items %}
+          <td>
+            {% if lesson %}
+              <strong>{{ lesson.assignment.subject.name }}</strong><br>
+              {{ lesson.assignment.teacher }}<br>
+              <span class="text-muted">{{ lesson.period.start_time }}–{{ lesson.period.end_time }}</span>
+            {% else %}
+              —
+            {% endif %}
+          </td>
+        {% endfor %}
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
+
+
+<!-- ================================ -->
+<!-- timetable/templates/timetable/my_teacher_timetable.html -->
+<!-- ================================ -->
+{% extends 'base.html' %}
+{% block content %}
+<h2>My Teaching Timetable</h2>
+<hr>
+
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th>Day</th>
+      <th>Period</th>
+      <th>Time</th>
+      <th>Class</th>
+      <th>Subject</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for l in lessons %}
+      <tr>
+        <td>{{ l.period.get_day_of_week_display }}</td>
+        <td>{{ l.period.index }}</td>
+        <td>{{ l.period.start_time }}–{{ l.period.end_time }}</td>
+        <td>{{ l.classroom.name }}</td>
+        <td>{{ l.assignment.subject.name }}</td>
+      </tr>
+    {% empty %}
+      <tr><td colspan="5">No lessons assigned.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
+
+
+<!-- ================================ -->
+<!-- timetable/templates/timetable/my_student_timetable.html -->
+<!-- ================================ -->
+{% extends 'base.html' %}
+{% block content %}
+<p>Redirecting to your class timetable...</p>
+{% endblock %}

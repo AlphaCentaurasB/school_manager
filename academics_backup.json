@@ -1,0 +1,614 @@
+[
+{
+    "model": "academics.academicyear",
+    "pk": 1,
+    "fields": {
+        "name": "2025",
+        "start_date": "2025-09-01",
+        "end_date": "2025-10-31",
+        "is_active": true
+    }
+},
+{
+    "model": "academics.academicyear",
+    "pk": 2,
+    "fields": {
+        "name": "Year 2025",
+        "start_date": "2025-09-01",
+        "end_date": "2025-10-31",
+        "is_active": true
+    }
+},
+{
+    "model": "academics.term",
+    "pk": 1,
+    "fields": {
+        "year": 2,
+        "name": "Term 1",
+        "start_date": "2025-01-05",
+        "end_date": "2025-03-31",
+        "is_active": true
+    }
+},
+{
+    "model": "academics.term",
+    "pk": 2,
+    "fields": {
+        "year": 1,
+        "name": "Term 2",
+        "start_date": "2026-01-05",
+        "end_date": "2025-09-30",
+        "is_active": true
+    }
+},
+{
+    "model": "academics.term",
+    "pk": 3,
+    "fields": {
+        "year": 1,
+        "name": "Term 3",
+        "start_date": "2025-09-01",
+        "end_date": "2025-10-31",
+        "is_active": true
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 1,
+    "fields": {
+        "name": "Grade 1",
+        "homeroom_teacher": 3
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 2,
+    "fields": {
+        "name": "Grade 2",
+        "homeroom_teacher": 10
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 3,
+    "fields": {
+        "name": "Grade 3",
+        "homeroom_teacher": 50
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 4,
+    "fields": {
+        "name": "Grade 4",
+        "homeroom_teacher": 87
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 5,
+    "fields": {
+        "name": "Grade 5",
+        "homeroom_teacher": 39
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 6,
+    "fields": {
+        "name": "Grade 6",
+        "homeroom_teacher": 105
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 7,
+    "fields": {
+        "name": "Grade 7",
+        "homeroom_teacher": 67
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 8,
+    "fields": {
+        "name": "Grade 8",
+        "homeroom_teacher": 72
+    }
+},
+{
+    "model": "academics.classroom",
+    "pk": 9,
+    "fields": {
+        "name": "Grade 9",
+        "homeroom_teacher": 94
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 1,
+    "fields": {
+        "code": "Maths",
+        "name": "Mathematics",
+        "description": ""
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 2,
+    "fields": {
+        "code": "Sci",
+        "name": "Science",
+        "description": ""
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 3,
+    "fields": {
+        "code": "Chem",
+        "name": "Chemistry",
+        "description": ""
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 4,
+    "fields": {
+        "code": "GEO",
+        "name": "Geography",
+        "description": ""
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 5,
+    "fields": {
+        "code": "MUS",
+        "name": "Music",
+        "description": ""
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 6,
+    "fields": {
+        "code": "ENG",
+        "name": "English",
+        "description": ""
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 7,
+    "fields": {
+        "code": "KSW",
+        "name": "Kiswahili",
+        "description": ""
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 8,
+    "fields": {
+        "code": "PHY",
+        "name": "Physics",
+        "description": ""
+    }
+},
+{
+    "model": "academics.subject",
+    "pk": 9,
+    "fields": {
+        "code": "BIO",
+        "name": "Biology",
+        "description": ""
+    }
+},
+{
+    "model": "academics.teachingassignment",
+    "pk": 1,
+    "fields": {
+        "teacher": 3,
+        "subject": 1,
+        "classroom": 1,
+        "term": 1
+    }
+},
+{
+    "model": "academics.teachingassignment",
+    "pk": 2,
+    "fields": {
+        "teacher": 3,
+        "subject": 2,
+        "classroom": 1,
+        "term": 1
+    }
+},
+{
+    "model": "academics.teachingassignment",
+    "pk": 3,
+    "fields": {
+        "teacher": 3,
+        "subject": 4,
+        "classroom": 2,
+        "term": 1
+    }
+},
+{
+    "model": "academics.teachingassignment",
+    "pk": 4,
+    "fields": {
+        "teacher": 10,
+        "subject": 1,
+        "classroom": 3,
+        "term": 1
+    }
+},
+{
+    "model": "academics.teachingassignment",
+    "pk": 5,
+    "fields": {
+        "teacher": 10,
+        "subject": 4,
+        "classroom": 9,
+        "term": 1
+    }
+},
+{
+    "model": "academics.teachingassignment",
+    "pk": 6,
+    "fields": {
+        "teacher": 50,
+        "subject": 2,
+        "classroom": 5,
+        "term": 1
+    }
+},
+{
+    "model": "academics.teachingassignment",
+    "pk": 7,
+    "fields": {
+        "teacher": 3,
+        "subject": 9,
+        "classroom": 9,
+        "term": 1
+    }
+},
+{
+    "model": "academics.teachingassignment",
+    "pk": 8,
+    "fields": {
+        "teacher": 111,
+        "subject": 9,
+        "classroom": 1,
+        "term": 1
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 1,
+    "fields": {
+        "student": 1,
+        "date": "2025-10-05",
+        "term": 1,
+        "status": "present",
+        "recorded_by": 111,
+        "created_at": "2025-10-05T07:13:46.078Z",
+        "updated_at": "2025-10-05T19:01:55.964Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 2,
+    "fields": {
+        "student": 2,
+        "date": "2025-10-05",
+        "term": 1,
+        "status": "present",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T08:26:57.287Z",
+        "updated_at": "2025-10-05T08:26:57.287Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 3,
+    "fields": {
+        "student": 5,
+        "date": "2025-10-05",
+        "term": 1,
+        "status": "absent",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T08:56:40.090Z",
+        "updated_at": "2025-10-05T08:56:40.090Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 5,
+    "fields": {
+        "student": 8,
+        "date": "2025-10-05",
+        "term": 1,
+        "status": "absent",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T09:26:10.081Z",
+        "updated_at": "2025-10-05T09:26:10.081Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 6,
+    "fields": {
+        "student": 6,
+        "date": "2025-10-05",
+        "term": 1,
+        "status": "absent",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T17:08:38.372Z",
+        "updated_at": "2025-10-05T17:08:38.372Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 7,
+    "fields": {
+        "student": 4,
+        "date": "2025-10-05",
+        "term": 1,
+        "status": "present",
+        "recorded_by": 10,
+        "created_at": "2025-10-05T17:28:04.083Z",
+        "updated_at": "2025-10-05T17:28:04.083Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 8,
+    "fields": {
+        "student": 13,
+        "date": "2025-10-05",
+        "term": 1,
+        "status": "present",
+        "recorded_by": 50,
+        "created_at": "2025-10-05T17:43:18.002Z",
+        "updated_at": "2025-10-05T17:43:18.002Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 9,
+    "fields": {
+        "student": 4,
+        "date": "2025-10-17",
+        "term": 1,
+        "status": "present",
+        "recorded_by": 10,
+        "created_at": "2025-10-18T06:02:07.785Z",
+        "updated_at": "2025-10-18T06:02:07.785Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 10,
+    "fields": {
+        "student": 5,
+        "date": "2025-11-01",
+        "term": 1,
+        "status": "present",
+        "recorded_by": 111,
+        "created_at": "2025-11-02T03:36:10.401Z",
+        "updated_at": "2025-11-02T03:36:10.401Z"
+    }
+},
+{
+    "model": "academics.attendancerecord",
+    "pk": 11,
+    "fields": {
+        "student": 6,
+        "date": "2025-11-01",
+        "term": 1,
+        "status": "present",
+        "recorded_by": 111,
+        "created_at": "2025-11-02T03:36:25.252Z",
+        "updated_at": "2025-11-02T03:36:25.252Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 1,
+    "fields": {
+        "student": 2,
+        "assignment": 1,
+        "term": 1,
+        "score": "56.00",
+        "max_score": "100.00",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T08:24:21.082Z",
+        "updated_at": "2025-10-05T18:46:08.278Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 2,
+    "fields": {
+        "student": 1,
+        "assignment": 1,
+        "term": 1,
+        "score": "77.00",
+        "max_score": "100.00",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T08:30:34.561Z",
+        "updated_at": "2025-10-05T08:30:34.562Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 3,
+    "fields": {
+        "student": 5,
+        "assignment": 1,
+        "term": 1,
+        "score": "45.00",
+        "max_score": "100.00",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T09:00:00.561Z",
+        "updated_at": "2025-10-05T09:00:00.561Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 4,
+    "fields": {
+        "student": 5,
+        "assignment": 2,
+        "term": 1,
+        "score": "65.00",
+        "max_score": "100.00",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T12:36:52.531Z",
+        "updated_at": "2025-10-05T12:36:52.531Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 5,
+    "fields": {
+        "student": 7,
+        "assignment": 3,
+        "term": 1,
+        "score": "66.00",
+        "max_score": "100.00",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T12:38:24.714Z",
+        "updated_at": "2025-10-05T12:38:24.714Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 6,
+    "fields": {
+        "student": 4,
+        "assignment": 4,
+        "term": 1,
+        "score": "85.00",
+        "max_score": "100.00",
+        "recorded_by": 10,
+        "created_at": "2025-10-05T12:39:01.423Z",
+        "updated_at": "2025-10-20T09:07:41.210Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 7,
+    "fields": {
+        "student": 10,
+        "assignment": 4,
+        "term": 1,
+        "score": "57.00",
+        "max_score": "100.00",
+        "recorded_by": 10,
+        "created_at": "2025-10-05T17:22:33.469Z",
+        "updated_at": "2025-10-05T17:23:30.961Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 8,
+    "fields": {
+        "student": 9,
+        "assignment": 4,
+        "term": 1,
+        "score": "73.00",
+        "max_score": "100.00",
+        "recorded_by": 10,
+        "created_at": "2025-10-05T17:22:46.082Z",
+        "updated_at": "2025-10-05T17:22:46.082Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 9,
+    "fields": {
+        "student": 13,
+        "assignment": 6,
+        "term": 1,
+        "score": "56.00",
+        "max_score": "100.00",
+        "recorded_by": 50,
+        "created_at": "2025-10-05T17:43:31.625Z",
+        "updated_at": "2025-10-05T17:43:31.625Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 10,
+    "fields": {
+        "student": 8,
+        "assignment": 3,
+        "term": 1,
+        "score": "59.00",
+        "max_score": "100.00",
+        "recorded_by": 3,
+        "created_at": "2025-10-05T18:52:10.125Z",
+        "updated_at": "2025-10-05T18:52:10.125Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 11,
+    "fields": {
+        "student": 1,
+        "assignment": 8,
+        "term": 1,
+        "score": "60.00",
+        "max_score": "100.00",
+        "recorded_by": 111,
+        "created_at": "2025-10-05T18:57:22.445Z",
+        "updated_at": "2025-11-02T03:37:18.949Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 12,
+    "fields": {
+        "student": 2,
+        "assignment": 8,
+        "term": 1,
+        "score": "49.00",
+        "max_score": "100.00",
+        "recorded_by": 111,
+        "created_at": "2025-10-05T18:57:38.007Z",
+        "updated_at": "2025-10-05T18:57:38.007Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 13,
+    "fields": {
+        "student": 5,
+        "assignment": 8,
+        "term": 1,
+        "score": "57.00",
+        "max_score": "100.00",
+        "recorded_by": 111,
+        "created_at": "2025-10-05T18:57:50.172Z",
+        "updated_at": "2025-11-02T03:35:46.393Z"
+    }
+},
+{
+    "model": "academics.mark",
+    "pk": 14,
+    "fields": {
+        "student": 6,
+        "assignment": 8,
+        "term": 1,
+        "score": "88.00",
+        "max_score": "100.00",
+        "recorded_by": 111,
+        "created_at": "2025-10-05T18:58:04.385Z",
+        "updated_at": "2025-11-02T03:36:38.904Z"
+    }
+}
+]

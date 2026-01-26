@@ -1,0 +1,334 @@
+:root{
+  --bg:#f6f8ff;          /* page background */
+  --bg2:#eef2ff;         /* secondary background */
+  --card: rgba(183, 230, 75, 0.692);
+  --stroke: rgba(10,20,40,.12);
+  --text:#0b1220;        /* main text */
+  --muted: rgba(11,18,32,.70);
+  --accent:#14b8a6;      /* teal */
+  --accent2:#3b82f6;     /* blue */
+  --shadow: 0 18px 60px rgba(10,20,40,.12);
+  --radius: 18px;
+  --radius2: 26px;
+}
+
+*{box-sizing:border-box}
+
+/* ✅ Make background truly global: body stays transparent; bg handled by .bg-slider + .bg-overlay */
+html,body{
+  margin:0;
+  padding:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  background: transparent;
+  color:var(--text);
+}
+body{position:relative; z-index:0; min-height:100vh}
+
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* ======================================================
+   ✅ GLOBAL BACKGROUND SLIDER (FULL VIEWPORT)
+   Requires HTML:
+     <div class="bg-slider"> ... .bg-slide ... </div>
+     <div class="bg-overlay"></div>
+====================================================== */
+.bg-slider{
+  position:fixed;
+  inset:0;
+  width:100vw;
+  height:100vh;
+  z-index:-3;
+  overflow:hidden;
+  pointer-events:none;
+}
+
+.bg-slide{
+  position:absolute;
+  inset:0;
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  opacity:0;
+  transform:scale(1.04);
+  transition: opacity 1.4s ease, transform 10s ease;
+  will-change: opacity, transform;
+}
+
+.bg-slide.active{
+  opacity:1;
+  transform:scale(1);
+}
+
+/* Soft overlay so text stays readable + adds depth */
+.bg-overlay{
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
+  background:
+    radial-gradient(1200px 800px at 10% 0%, rgba(35,211,168,.20), transparent 55%),
+    radial-gradient(1000px 700px at 90% 10%, rgba(106,169,255,.18), transparent 58%),
+    linear-gradient(180deg, rgba(246,248,255,.78), rgba(238,242,255,.90));
+}
+
+/* Optional: subtle grain for premium look (safe + light) */
+.bg-overlay::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  opacity:.06;
+  pointer-events:none;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E");
+  background-size:180px 180px;
+}
+
+.container{width:min(1120px, 92vw); margin:0 auto}
+
+.topbar{background:rgba(255,255,255,.04); border-bottom:1px solid var(--stroke)}
+.topbar-inner{display:flex;justify-content:space-between;gap:14px; padding:10px 0; font-size:13px; color:var(--muted)}
+.topbar-left span{margin-right:14px}
+.toplink{padding:6px 10px;border:1px solid var(--stroke);border-radius:999px}
+.toplink:hover{border-color:rgba(35,211,168,.7); color:var(--text)}
+
+.navbar{position:sticky;top:0; z-index:50; backdrop-filter: blur(14px); background:rgba(11,18,32,.55); border-bottom:1px solid var(--stroke)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between; padding:14px 0; gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:14px; display:grid; place-items:center; font-weight:800;
+background: linear-gradient(135deg, rgba(35,211,168,.95), rgba(106,169,255,.95)); color:#07101a; box-shadow: var(--shadow)}
+.brand-title{font-weight:800; letter-spacing:.2px}
+.brand-sub{font-size:12px;color:var(--muted)}
+.brand.mini .logo{width:38px;height:38px;border-radius:12px}
+
+.navlinks{display:flex;align-items:center;gap:14px}
+.navlinks a{font-size:14px;color:var(--muted); padding:8px 10px; border-radius:999px}
+.navlinks a:hover{color:var(--text); background:rgba(255,255,255,.06)}
+.burger{display:none; background:transparent; border:1px solid var(--stroke); color:var(--text);
+padding:8px 10px;border-radius:12px}
+
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; border-radius:999px;
+padding:10px 14px; font-weight:700; border:1px solid var(--stroke)}
+.btn-lg{padding:12px 16px}
+.btn-solid{background: linear-gradient(135deg, rgba(35,211,168,.95), rgba(106,169,255,.95)); color:#07101a; border:none}
+.btn-solid:hover{filter:brightness(1.05)}
+.btn-ghost{background:rgba(255,255,255,.06)}
+.btn-ghost:hover{border-color:rgba(35,211,168,.7)}
+
+.hero{padding:44px 0 10px}
+.hero-grid{display:grid; grid-template-columns: 1.05fr .95fr; gap:26px; align-items:center}
+.pill{display:inline-flex; gap:10px; align-items:center; padding:8px 12px; border-radius:999px;
+background:rgba(255,255,255,.06); border:1px solid var(--stroke); color:var(--muted); font-size:13px}
+h1{font-size:44px; line-height:1.06; margin:14px 0 10px}
+.lead{color:var(--muted); font-size:16px; line-height:1.6; margin:0 0 16px}
+.hero-actions{display:flex; gap:12px; flex-wrap:wrap; margin:14px 0 18px}
+.hero-metrics{display:grid; grid-template-columns: repeat(4,1fr); gap:10px}
+.metric{background:rgba(255,255,255,.05); border:1px solid var(--stroke); border-radius:16px; padding:12px 12px}
+.metric .num{font-weight:900; font-size:18px}
+.metric .lbl{color:var(--muted); font-size:12px; margin-top:4px}
+
+.slider{position:relative; border-radius: var(--radius2); overflow:hidden; border:1px solid var(--stroke);
+box-shadow: var(--shadow); min-height: 420px}
+.slides{position:absolute; inset:0}
+.slide{position:absolute; inset:0; background-size:cover; background-position:center; opacity:0; transform:scale(1.03);
+transition: opacity .7s ease, transform .9s ease}
+.slide.active{opacity:1; transform:scale(1)}
+.slider:after{content:""; position:absolute; inset:0;
+background: radial-gradient(800px 420px at 30% 10%, rgba(35,211,168,.20), transparent 55%),
+linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.55)); pointer-events:none}
+
+.slider-ui{position:absolute; left:14px; right:14px; top:14px; display:flex; justify-content:space-between; align-items:center; z-index:2}
+.iconbtn{width:44px;height:44px;border-radius:14px; border:1px solid var(--stroke);
+background:rgba(11,18,32,.55); color:var(--text); font-size:26px; cursor:pointer}
+.iconbtn:hover{border-color:rgba(35,211,168,.7)}
+.dots{display:flex; gap:8px; justify-content:center; align-items:center}
+.dot{width:8px;height:8px;border-radius:999px; background:rgba(255,255,255,.35); border:1px solid rgba(255,255,255,.12); cursor:pointer}
+.dot.active{background:rgba(35,211,168,.95)}
+
+.glass-card{position:absolute; z-index:2; right:16px; bottom:16px; width:min(320px, 85%);
+background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.18);
+border-radius:18px; padding:14px 14px; backdrop-filter: blur(14px)}
+.gc-title{font-weight:900}
+.gc-body{color:var(--muted); font-size:13px; line-height:1.5; margin-top:6px}
+.gc-link{display:inline-block; margin-top:10px; color:var(--text); font-weight:800}
+
+.section{padding:58px 0}
+.section.alt{background:rgba(255,255,255,.03); border-top:1px solid rgba(255,255,255,.06); border-bottom:1px solid rgba(255,255,255,.06)}
+.section-head{margin-bottom:16px}
+.section-head.split{display:flex; justify-content:space-between; align-items:end; gap:16px}
+h2{margin:0 0 10px; font-size:30px}
+.muted{color:var(--muted)}
+.link{color:rgba(35,211,168,.95); font-weight:800}
+
+.two-col{display:grid; grid-template-columns: 1fr 1fr; gap:18px; align-items:start}
+.feature-row{margin-top:14px; display:grid; gap:10px}
+.feature{display:flex; gap:12px; background:rgba(255,255,255,.05); border:1px solid var(--stroke); border-radius:18px; padding:12px}
+.fi{width:38px;height:38px;border-radius:14px; display:grid; place-items:center; background:rgba(35,211,168,.12); border:1px solid rgba(35,211,168,.22)}
+.ft{font-weight:900}
+.fd{color:var(--muted); font-size:13px; margin-top:4px}
+
+.card{background:rgba(255,255,255,.05); border:1px solid var(--stroke); border-radius: var(--radius); padding:16px; box-shadow: 0 10px 30px rgba(0,0,0,.18)}
+.media-card{padding:0; overflow:hidden; position:relative}
+.media-card img{height:340px; width:100%; object-fit:cover}
+.media-overlay{position:absolute; inset:auto 0 0 0; padding:16px; background:linear-gradient(180deg, transparent, rgba(0,0,0,.62))}
+.media-overlay .big{font-weight:900}
+.media-overlay .small{color:rgba(255,255,255,.75); font-size:13px; margin-top:6px}
+
+.grid{display:grid; gap:14px}
+.cards-6{grid-template-columns: repeat(3, 1fr)}
+.cards-3{grid-template-columns: repeat(3, 1fr)}
+
+.ci{width:42px;height:42px;border-radius:16px; display:grid; place-items:center; background:rgba(106,169,255,.12); border:1px solid rgba(106,169,255,.22)}
+.ct{font-weight:900; margin-top:10px}
+.cd{color:var(--muted); font-size:13px; margin-top:6px; line-height:1.5}
+
+.news-card{padding:0; overflow:hidden}
+.news-card img{height:180px; width:100%; object-fit:cover}
+.news-body{padding:14px}
+.tag{display:inline-flex; padding:6px 10px; border-radius:999px; background:rgba(255,255,255,.06); border:1px solid var(--stroke); color:var(--muted); font-size:12px}
+.news-body h3{margin:10px 0 6px; font-size:18px}
+
+.cta-band{padding:34px 0; background: linear-gradient(135deg, rgba(35,211,168,.18), rgba(106,169,255,.14));
+border-top:1px solid rgba(255,255,255,.08); border-bottom:1px solid rgba(255,255,255,.08)}
+.cta-inner{display:flex; justify-content:space-between; align-items:center; gap:16px}
+.cta-inner h2{margin:0 0 8px}
+.cta-actions{display:flex; gap:12px; flex-wrap:wrap}
+
+.event-card{display:flex; gap:14px; align-items:flex-start}
+.datebox{width:62px; border-radius:18px; padding:10px 10px; text-align:center;
+background:rgba(255,255,255,.06); border:1px solid var(--stroke)}
+.datebox .d{font-weight:950; font-size:22px}
+.datebox .m{color:var(--muted); font-weight:800; font-size:12px; margin-top:2px}
+
+.footer{padding:44px 0 22px; background:rgba(0,0,0,.18); border-top:1px solid rgba(255,255,255,.06)}
+.foot-grid{display:grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap:16px; align-items:start}
+.foot-col{display:grid; gap:10px}
+.foot-head{font-weight:900}
+.foot-col a{color:var(--muted)}
+.foot-col a:hover{color:var(--text)}
+.foot-bottom{display:flex; justify-content:space-between; gap:14px; border-top:1px solid rgba(255,255,255,.08); padding-top:14px; margin-top:18px; font-size:13px}
+
+@media (max-width: 980px){
+  .hero-grid{grid-template-columns:1fr; }
+  .slider{min-height: 360px}
+  h1{font-size:38px}
+  .two-col{grid-template-columns:1fr}
+  .cards-6{grid-template-columns: repeat(2, 1fr)}
+  .cards-3{grid-template-columns:1fr}
+  .cta-inner{flex-direction:column; align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width: 700px){
+  .navlinks{display:none; position:absolute; top:68px; left:4vw; right:4vw; padding:12px;
+    background:rgba(11,18,32,.92); border:1px solid var(--stroke); border-radius:18px; flex-direction:column; align-items:stretch}
+  .navlinks.open{display:flex}
+  .burger{display:inline-flex}
+  .hero-metrics{grid-template-columns: repeat(2, 1fr)}
+  .cards-6{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+
+/* ======================================================
+   SOLID BRIGHT CARD THEME (override glassy cards)
+   Paste at the very bottom of home.css
+====================================================== */
+
+:root{
+  /* Theme you circled: teal → blue brand */
+  --cardSolid: rgba(255,255,255,.92);
+  --cardSolid2: rgba(255,255,255,.86);
+  --cardStroke: rgba(255,255,255,.18);
+  --cardText: #07101a;
+  --cardMuted: rgba(7,16,26,.72);
+
+  --chipSolid: rgba(35,211,168,.95); /* teal like your Login button */
+  --chipText: #07101a;
+
+  --shadowSolid: 0 18px 55px rgba(0,0,0,.30);
+}
+
+/* 1) Make ALL “cards” solid and bright */
+.card,
+.metric,
+.feature,
+.datebox,
+.news-card,
+.event-card,
+.media-card,
+.glass-card{
+  background: var(--cardSolid) !important;
+  border: 1px solid var(--cardStroke) !important;
+  box-shadow: var(--shadowSolid) !important;
+  color: var(--cardText) !important;
+  backdrop-filter: none !important;
+}
+
+/* Text inside cards becomes dark for contrast */
+.card .muted,
+.metric .lbl,
+.fd,
+.cd,
+.gc-body,
+.datebox .m,
+.news-body .muted{
+  color: var(--cardMuted) !important;
+}
+
+/* Headlines inside cards */
+.ct,
+.ft,
+.gc-title,
+.news-body h3{
+  color: var(--cardText) !important;
+}
+
+/* 2) Make “pill”, “tag”, “datebox”, icons look like solid chips */
+.pill,
+.tag{
+  background: rgba(35,211,168,.92) !important;
+  color: var(--chipText) !important;
+  border: none !important;
+  box-shadow: 0 14px 35px rgba(0,0,0,.22) !important;
+}
+
+/* 3) Make feature icons + module icons match the theme */
+.fi,
+.ci{
+  background: rgba(35,211,168,.16) !important;
+  border: 1px solid rgba(35,211,168,.28) !important;
+  color: var(--cardText) !important;
+}
+
+/* 4) Make the metrics row cards solid and crisp */
+.metric{
+  background: rgba(255,255,255,.90) !important;
+}
+.metric .num{
+  color: var(--cardText) !important;
+}
+
+/* 5) News card image stays as-is, body becomes solid */
+.news-card{ overflow:hidden; }
+.news-body{
+  background: transparent !important;
+}
+
+/* 6) Glass card inside hero: convert to solid promo card */
+.glass-card{
+  background: rgba(255,255,255,.90) !important;
+}
+.gc-link{
+  color: rgba(20,184,166,1) !important; /* teal link */
+}
+
+/* 7) Sections that used faint background should remain subtle */
+.section.alt{
+  background: rgba(255,255,255,.06) !important;
+}
+
+/* 8) Optional: make buttons “pop” same as theme (keeps your current style) */
+.btn-ghost{
+  background: rgba(255,255,255,.14) !important;
+  border-color: rgba(255,255,255,.22) !important;
+  color: rgba(255,255,255,.92) !important;
+}

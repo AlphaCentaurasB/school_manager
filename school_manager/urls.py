@@ -4,7 +4,8 @@ from django.shortcuts import redirect
 
 urlpatterns = [
     # Root route → redirect to portal
-    path('', lambda request: redirect('portal/', permanent=False)),
+    path("", include("landing.urls")),
+
 
     # Django Admin
     path("admin/", admin.site.urls),
@@ -20,4 +21,13 @@ urlpatterns = [
 
     # Accountant module
     path("accountant/", include("accountant.urls")),
+
+    # Timetable
+    path("timetable/", include("timetable.urls")),
+    
+    #Payments (MPESA integration logic)
+    path("payments/", include("payments.urls")),
+
+
 ]
+

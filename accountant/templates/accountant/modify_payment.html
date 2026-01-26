@@ -1,91 +1,342 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Modify Student Payments</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Modify Student Payments</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+
+        /* GENERAL THEME */
+        body {
+            background: #e9eff8;
+            min-height: 100vh;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        /* SCHOOL HEADER */
+        .school-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .school-header img {
+            width: 70px;
+            margin-bottom: 6px;
+        }
+        .school-name {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #2446c4;
+            letter-spacing: 1px;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            font-weight: 750;
+            font-size: 1.45rem;
+            color: #1f3fad;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* TITLE ICON GRADIENT */
+        .title-icon {
+            background: linear-gradient(135deg, #3a6ff0, #00c9ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 1.4rem;
+        }
+
+        /* PILL BUTTONS (PRIMARY) */
+        .btn-pill {
+            border-radius: 999px;
+            padding: 10px 26px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #fff;
+            border: none;
+            background: linear-gradient(135deg, #3a6ff0, #00c9ff);
+            box-shadow: 0 4px 12px rgba(0, 102, 255, 0.3);
+            transition: 0.25s ease;
+            cursor: pointer;
+        }
+        .btn-pill:hover {
+            opacity: 0.92;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 102, 255, 0.35);
+        }
+
+        /* OUTLINED PILL BUTTON */
+        .btn-pill-outline {
+            border-radius: 999px;
+            padding: 10px 26px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border: 2px solid #3a6ff0;
+            color: #2b4cdf;
+            background: #f6f8ff;
+            transition: .3s ease;
+        }
+        .btn-pill-outline:hover {
+            background: #dde8ff;
+            color: #0e33a5;
+            transform: translateY(-2px);
+        }
+
+        /* FILTER CARD */
+        .filters-card {
+            background: white;
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: 0 6px 22px rgba(0,0,0,0.06);
+            border: 1px solid #dbe2f2;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #344e8b;
+        }
+
+        .search-input::placeholder {
+            color: #7f8bb8;
+        }
+
+        /* STUDENT CARD */
+        .student-card {
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 6px 22px rgba(0,0,0,0.06);
+            border: 1px solid #d6dff0;
+        }
+
+        /* STUDENT HEADER BAR WITH GRADIENT */
+        .student-header {
+            padding: 16px;
+            font-weight: 700;
+            font-size: 1rem;
+            color: #fff;
+            border-radius: 20px 20px 0 0;
+            background: linear-gradient(135deg, #3a6ff0, #00c9ff);
+        }
+
+        /* FLOATING ROWS TABLE STYLE */
+        .floating-table-container {
+            padding: 16px;
+        }
+
+        .floating-row {
+            background: #ffffff;
+            border-radius: 14px;
+            margin-bottom: 14px;
+            padding: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+            transition: 0.25s ease;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr auto;
+            align-items: center;
+        }
+
+        .floating-row:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.10);
+            background: #f1f7ff;
+        }
+
+        .row-label {
+            font-weight: 600;
+            color: #1a2d60;
+        }
+        .amount-positive {
+            color: #02a640;
+            font-weight: 700;
+        }
+
+        /* PILL ACTION BUTTONS */
+        .btn-pill-edit {
+            border-radius: 999px;
+            padding: 6px 16px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, #4a7bfd, #4ddbff);
+            border: none;
+            color: #fff;
+            box-shadow: 0 3px 10px rgba(0, 102, 255, 0.25);
+        }
+        .btn-pill-edit:hover {
+            opacity: 0.92;
+            transform: translateY(-2px);
+        }
+
+        .btn-pill-delete {
+            border-radius: 999px;
+            padding: 6px 16px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, #ff5c5c, #ff2d2d);
+            border: none;
+            color: #fff;
+            box-shadow: 0 3px 10px rgba(255, 80, 80, 0.25);
+        }
+        .btn-pill-delete:hover {
+            opacity: 0.92;
+            transform: translateY(-2px);
+        }
+
+        /* TABLE HEADER BAR */
+        .table-header-bar {
+            font-weight: 700;
+            padding: 10px 20px;
+            margin-bottom: 10px;
+            border-radius: 14px;
+            background: #e4ecff;
+            color: #1c3ea3;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr auto;
+        }
+
+    </style>
 </head>
-<body class="bg-light">
+
+<body>
+
 <div class="container py-4">
-  <h4 class="text-primary mb-3">Modify Student Payment Information</h4>
 
-  <!-- Filters -->
-  <form method="get" class="row g-2 mb-4">
-    <div class="col-md-4">
-      <select name="classroom" class="form-select">
-        <option value="">All Classrooms</option>
-        {% for c in classrooms %}
-          <option value="{{ c.id }}" {% if classroom_id == c.id|stringformat:"s" %}selected{% endif %}>{{ c.name }}</option>
-        {% endfor %}
-      </select>
+    <!-- SCHOOL HEADER -->
+    <div class="school-header">
+        <img src="{% static 'images/logo.png' %}" alt="School Logo">
+        <div class="school-name">GRAND OAK ACADEMY</div>
     </div>
-    <div class="col-md-4">
-      <input type="text" name="q" class="form-control" placeholder="Search by name or admission number" value="{{ query }}">
-    </div>
-    <div class="col-md-4">
-      <button class="btn btn-primary" type="submit">Filter</button>
-    </div>
-  </form>
 
-  <!-- Results -->
-  {% if student_data %}
-    {% for student, payments in student_data %}
-      <div class="card mb-3 shadow-sm">
-        <div class="card-header bg-white">
-          <strong>{{ student.user.get_full_name|default:student.user.username }}</strong>
-          — {{ student.admission_number }} | {{ student.classroom.name }}
-        </div>
-        <div class="card-body">
-          {% if payments %}
-            <table class="table table-bordered table-sm align-middle">
-              <thead class="table-light">
-                <tr>
-                  <th>Date</th>
-                  <th>Amount (KSh)</th>
-                  <th>Fee Type</th>
-                  <th>Term</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                {% for p in payments %}
-                <tr>
-                  <td>{{ p.date|date:"Y-m-d" }}</td>
-                  <td>{{ p.amount }}</td>
-                  <td>{{ p.fee_type.name }}</td>
-                  <td>
-                    {% if p.term %}
-                      {{ p.term.name }}
+    <!-- TITLE + BACK BUTTON -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3 class="page-title">
+            <i class="bi bi-folder2-open title-icon"></i>
+            Modify Student Payment Information
+        </h3>
+
+        <a href="{% url 'accountant_dashboard' %}" class="btn-pill-outline">
+            <i class="bi bi-arrow-left"></i> Back to Dashboard
+        </a>
+    </div>
+
+    <!-- FILTERS CARD -->
+    <div class="filters-card mb-4">
+        <form method="get" class="row g-3">
+
+            <div class="col-md-4">
+                <label class="form-label"><i class="bi bi-buildings"></i> Classroom</label>
+                <select name="classroom" class="form-select">
+                    <option value="">All Classrooms</option>
+                    {% for c in classrooms %}
+                        <option value="{{ c.id }}"
+                            {% if classroom_id == c.id|stringformat:"s" %}selected{% endif %}>
+                            {{ c.name }}
+                        </option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label"><i class="bi bi-search"></i> Search Student</label>
+                <input type="text" name="q" class="form-control search-input"
+                       placeholder="Search by name or admission number"
+                       value="{{ query|default:'' }}">
+            </div>
+
+            <div class="col-md-4 d-flex align-items-end">
+                <button class="btn-pill w-100" type="submit">
+                    <i class="bi bi-funnel-fill"></i> Apply Filters
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- RESULTS -->
+    {% if student_data %}
+        {% for student, payments in student_data %}
+
+            <div class="student-card mb-4">
+
+                <!-- STUDENT HEADER (gradient) -->
+                <div class="student-header">
+                    <i class="bi bi-person-circle"></i>
+                    {{ student.user.get_full_name|default:student.user.username }}
+                    — {{ student.admission_number }}
+                    <span class="text-light">| {{ student.classroom.name }}</span>
+                </div>
+
+                <div class="floating-table-container">
+
+                    {% if payments %}
+
+                        <!-- TABLE HEADER BAR -->
+                        <div class="table-header-bar">
+                            <div>Date</div>
+                            <div>Amount (KSh)</div>
+                            <div>Fee Type</div>
+                            <div>Term</div>
+                            <div class="text-center">Action</div>
+                        </div>
+
+                        <!-- FLOATING ROWS -->
+                        {% for p in payments %}
+                        <div class="floating-row">
+
+                            <div>{{ p.date|date:"Y-m-d" }}</div>
+
+                            <div class="amount-positive">{{ p.amount|floatformat:2 }}</div>
+
+                            <div>{{ p.fee_type.name }}</div>
+
+                            <div>
+                                {% if p.term %}
+                                    {{ p.term.name }}
+                                {% else %}
+                                    <span class="text-muted">-</span>
+                                {% endif %}
+                            </div>
+
+                            <div class="text-center">
+                                <a href="{% url 'edit_payment' p.id %}" class="btn-pill-edit me-2">
+                                    <i class="bi bi-pencil-square"></i> Edit
+                                </a>
+
+                                <form action="{% url 'delete_payment' p.id %}" method="post" class="d-inline">
+                                    {% csrf_token %}
+                                    <button class="btn-pill-delete"
+                                            onclick="return confirm('Delete this payment?')">
+                                        <i class="bi bi-trash"></i> Delete
+                                    </button>
+                                </form>
+                            </div>
+
+                        </div>
+                        {% endfor %}
+
                     {% else %}
-                      -
+                        <p class="text-muted">No payments found.</p>
                     {% endif %}
-                  </td>
-                  <td>
-                    <a href="{% url 'edit_payment' p.id %}" class="btn btn-sm btn-outline-primary">Edit</a>
-                    <form action="{% url 'delete_payment' p.id %}" method="post" class="d-inline">
-                      {% csrf_token %}
-                      <button class="btn btn-sm btn-outline-danger" type="submit" onclick="return confirm('Delete this payment?')">Delete</button>
-                    </form>
-                  </td>
-                </tr>
-                {% endfor %}
-              </tbody>
-            </table>
-          {% else %}
-            <p class="text-muted">No payments found for this student.</p>
-          {% endif %}
-        </div>
-      </div>
-    {% endfor %}
-  {% else %}
-    <p class="text-muted">No matching students found.</p>
-  {% endif %}
+
+                </div>
+
+            </div>
+        {% endfor %}
+
+    {% else %}
+        <p class="text-muted text-center py-5">
+            <i class="bi bi-exclamation-triangle text-danger"></i> No matching students found.
+        </p>
+    {% endif %}
+
 </div>
+
 </body>
-<div class="mt-4 text-center">
-  <a href="{% url 'accountant_dashboard' %}" class="btn btn-outline-primary">
-    ← Back to Dashboard
-  </a>
-</div>
 </html>

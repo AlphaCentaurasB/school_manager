@@ -259,6 +259,29 @@ from students.models import Student
 from academics.models import Term
 from accountant.utils import auto_allocate_payment
 
+from django.http import JsonResponse
+from django.views.decorators.http import require_GET
+from django.db.models import Sum
+
+@login_required(login_url="/portal/login/")
+@require_GET
+def get_student_balance(request):
+    admission = request.GET.get("admission")
+
+    try:
+        student = Student.objects.get(admission_number=admission)
+    except Student.DoesNotExist:
+        return JsonResponse({"exists": False}, status=404)
+
+    # Compute student balance
+    fees = StudentFee.objects.filter(student=student)
+    balance = fees.aggregate(t=Sum("balance"))["t"] or 0
+
+    return JsonResponse({
+        "exists": True,
+        "student": student.user.get_full_name(),
+        "balance": float(balance)
+    })
 
 
 @login_required(login_url="/portal/login/")
@@ -268,6 +291,7 @@ def record_payment_auto(request):
     allocates lump-sum payments according to FeeType priority order.
     """
     context = {}
+    context["fee_types"] = FeeType.objects.all().order_by('priority')
     if request.method == "POST":
         admission_number = request.POST.get("admission_number")
         amount = request.POST.get("amount")
@@ -301,16 +325,20 @@ def record_payment_auto(request):
         )
 
         # Auto-allocate based on priority
-        remaining = auto_allocate_payment(student, amount_decimal)
-
-        # Display success message
-        if remaining > 0:
+        new_balance = auto_allocate_payment(student, amount_decimal)
+        if new_balance < 0:
             messages.info(
                 request,
-                f"Auto-allocation done. KSh {remaining} unallocated (overpayment)."
+                f"Overpayment of KSh {abs(new_balance)} recorded."
+            )
+        elif new_balance > 0:
+            messages.warning(
+                request,
+                f"Student still owes KSh {new_balance}."
             )
         else:
-            messages.success(request, "Payment successfully auto-allocated by priority.")
+            messages.success(request, "Balance cleared.")
+
 
         return redirect("record_payment_auto")
 
@@ -425,42 +453,78 @@ def delete_payment(request, payment_id):
 # ============================================================
 # STUDENT & GRADE PAGES
 # ============================================================
+
 @login_required(login_url="/portal/login/")
 def student_fee_detail(request, student_id):
+    from decimal import Decimal
+
     student = get_object_or_404(Student, id=student_id)
+
+    # Refresh fee rows (does NOT touch fee_balance)
     _recompute_student_fees(student)
+    student.refresh_from_db()
+
+    # Get all StudentFee rows
     student_fees = StudentFee.objects.filter(student=student).select_related("fee_type")
 
+    # Total due & paid for display only (not balance logic)
     total_due = student_fees.aggregate(t=Sum("total_amount"))["t"] or Decimal("0.00")
     total_paid = student_fees.aggregate(t=Sum("amount_paid"))["t"] or Decimal("0.00")
-    balance = total_due - total_paid
 
-    # --- New compulsory vs optional breakdown ---
-    compulsory_fees = student_fees.filter(fee_type__is_compulsory=True)
-    optional_fees = student_fees.filter(fee_type__is_compulsory=False)
+    # ---------------------------
+    # TRUE BALANCE & OVERPAYMENT
+    # ---------------------------
+    net = student.fee_balance          # may be positive, zero, or negative
 
-    total_due_c = compulsory_fees.aggregate(t=Sum("total_amount"))["t"] or Decimal("0.00")
-    total_due_o = optional_fees.aggregate(t=Sum("total_amount"))["t"] or Decimal("0.00")
+    if net > 0:
+        actual_balance = net           # student owes money
+        overpayment = Decimal("0.00")
+    elif net < 0:
+        actual_balance = Decimal("0.00")
+        overpayment = abs(net)         # student overpaid
+    else:
+        # exactly zero
+        actual_balance = Decimal("0.00")
+        overpayment = Decimal("0.00")
 
-    total_paid_c = compulsory_fees.aggregate(t=Sum("amount_paid"))["t"] or Decimal("0.00")
-    total_paid_o = optional_fees.aggregate(t=Sum("amount_paid"))["t"] or Decimal("0.00")
+    # ---------------------------
+    # COMPULSORY vs OPTIONAL
+    # ---------------------------
 
+    compulsory = student_fees.filter(fee_type__is_compulsory=True)
+    optional = student_fees.filter(fee_type__is_compulsory=False)
+
+    total_due_c = compulsory.aggregate(t=Sum("total_amount"))["t"] or Decimal("0.00")
+    total_paid_c = compulsory.aggregate(t=Sum("amount_paid"))["t"] or Decimal("0.00")
     balance_c = total_due_c - total_paid_c
+
+    total_due_o = optional.aggregate(t=Sum("total_amount"))["t"] or Decimal("0.00")
+    total_paid_o = optional.aggregate(t=Sum("amount_paid"))["t"] or Decimal("0.00")
     balance_o = total_due_o - total_paid_o
 
+    # ---------------------------
+    # RENDER
+    # ---------------------------
     return render(
         request,
         "accountant/student_fee_detail.html",
         {
             "student": student,
             "student_fees": student_fees,
+
+            # Overall
             "total_due": total_due,
             "total_paid": total_paid,
-            "balance": balance,
-            # New additions
+
+            # TRUE values (money owed vs overpaid)
+            "actual_balance": actual_balance,
+            "overpayment": overpayment,
+
+            # Breakdown
             "total_due_c": total_due_c,
             "total_paid_c": total_paid_c,
             "balance_c": balance_c,
+
             "total_due_o": total_due_o,
             "total_paid_o": total_paid_o,
             "balance_o": balance_o,

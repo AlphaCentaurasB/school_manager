@@ -2,38 +2,266 @@
 {% block title %}Record Payment (Auto Allocation){% endblock %}
 
 {% block content %}
-<div class="container mt-4">
-  <h4 class="mb-3 text-primary">
-    <i class="bi bi-lightning-charge"></i> Record Payment (Auto-Allocation Enabled)
-  </h4>
 
-  <form method="post">
-    {% csrf_token %}
-    <div class="row mb-3">
-      <div class="col-md-6">
-        <label class="form-label fw-semibold">Admission Number</label>
-        <input type="text" name="admission_number" class="form-control" placeholder="e.g. 2024-001" required>
-      </div>
-      <div class="col-md-6">
-        <label class="form-label fw-semibold">Amount (KSh)</label>
-        <input type="number" step="0.01" name="amount" class="form-control" placeholder="Enter amount" required>
-      </div>
+<style>
+/* === Apply same theme as Accountant Dashboard === */
+
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Main container becomes glass card */
+.modern-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 40px;
+    color: #e4e7ff;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title */
+.modern-title {
+    font-size: 26px;
+    font-weight: 600;
+    color: #74c0fc;
+    text-shadow: 0 0 10px rgba(116,192,252,0.5);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Styled inputs */
+.modern-input {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff;
+    backdrop-filter: blur(8px);
+    border-radius: 10px;
+    padding: 12px;
+    transition: 0.3s;
+}
+
+.modern-input:focus {
+    border-color: #74c0fc;
+    box-shadow: 0 0 10px rgba(116,192,252,0.5);
+}
+
+/* Buttons */
+.modern-btn-primary {
+    background: rgba(72,201,176,0.8);
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.modern-btn-primary:hover {
+    background: rgba(72,201,176,1);
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(72,201,176,0.8);
+}
+
+.modern-btn-secondary {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #ddd;
+    padding: 12px 20px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.modern-btn-secondary:hover {
+    background: rgba(116,192,252,0.2);
+    border-color: #74c0fc;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Animated message alerts */
+.modern-alert {
+    border-radius: 10px;
+    font-weight: 500;
+    padding: 12px;
+    animation: fadeIn 0.45s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Fee table styling */
+.fee-table {
+    background: rgba(255,255,255,0.06);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.fee-table thead {
+    background: rgba(255,255,255,0.12);
+    font-weight: 600;
+    color: #a8caff;
+}
+
+.fee-table tbody tr:hover {
+    background: rgba(255,255,255,0.12);
+    transition: 0.25s;
+}
+</style>
+
+
+<div class="container">
+    <div class="modern-card">
+
+        <h4 class="modern-title">
+            <i class="bi bi-lightning-charge"></i>
+            Record Payment (Auto-Allocation Enabled)
+        </h4>
+
+        <form id="autoPaymentForm" method="post">
+            {% csrf_token %}
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Admission Number</label>
+                    <input type="text"
+                           name="admission_number"
+                           id="admissionNumber"
+                           class="form-control modern-input"
+                           placeholder="e.g. 2024-001"
+                           required>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Amount (KSh)</label>
+                    <input type="number"
+                           step="0.01"
+                           id="amountValue"
+                           name="amount"
+                           class="form-control modern-input"
+                           placeholder="Enter amount"
+                           required>
+                </div>
+            </div>
+
+            <button type="submit" class="modern-btn-primary">
+                <i class="bi bi-lightning-charge"></i> Auto-Allocate Payment
+            </button>
+
+            <a href="{% url 'accountant_dashboard' %}" class="modern-btn-secondary ms-2">
+                ← Back to Dashboard
+            </a>
+        </form>
+
+        {% if messages %}
+        <div class="mt-4">
+            {% for message in messages %}
+                <div class="modern-alert alert-{{ message.tags }}">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <!-- =========================================== -->
+        <!-- FEE TYPES AND PRIORITIES TABLE             -->
+        <!-- =========================================== -->
+
+        <hr class="mt-5 mb-4" style="border-color: rgba(255,255,255,0.2);">
+
+        <h5 class="modern-title">
+            <i class="bi bi-list-ol"></i>
+            Fee Types & Priority Order
+        </h5>
+
+        <div class="table-responsive mt-3 fee-table">
+            <table class="table table-dark table-hover">
+                <thead>
+                    <tr>
+                        <th>Priority</th>
+                        <th>Fee Type</th>
+                        <th>Compulsory?</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for ft in fee_types %}
+                    <tr>
+                        <td>{{ ft.priority }}</td>
+                        <td>{{ ft.name }}</td>
+                        <td>
+                            {% if ft.is_compulsory %}
+                                <span class="badge bg-success">Yes</span>
+                            {% else %}
+                                <span class="badge bg-warning text-dark">Optional</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
     </div>
-
-    <button type="submit" class="btn btn-success">
-      <i class="bi bi-lightning-charge"></i> Auto-Allocate Payment
-    </button>
-    <a href="{% url 'accountant_dashboard' %}" class="btn btn-outline-secondary ms-2">
-      ← Back to Dashboard
-    </a>
-  </form>
-
-  {% if messages %}
-  <div class="mt-4">
-    {% for message in messages %}
-      <div class="alert alert-{{ message.tags }}">{{ message }}</div>
-    {% endfor %}
-  </div>
-  {% endif %}
 </div>
+
+<!-- =========================== -->
+<!-- JAVASCRIPT: CONFIRMATION   -->
+<!-- =========================== -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("autoPaymentForm");
+
+    form.addEventListener("submit", function (e) {
+        e.preventDefault();  // block immediate form submission
+
+        const admission = document.getElementById("admissionNumber").value;
+        const amount = document.getElementById("amountValue").value;
+
+        if (!admission || !amount) {
+            alert("Please enter admission number and amount.");
+            return;
+        }
+
+        // Fetch student balance first
+        fetch(`/accountant/get-student-balance/?admission=${admission}`)
+            .then(res => res.json())
+            .then(data => {
+                if (!data.exists) {
+                    alert("No student found with that admission number.");
+                    return;
+                }
+
+                const student = data.student;
+                const balance = data.balance;
+
+                const msg =
+`Student: ${student}
+Current Balance: KSh ${balance}
+
+Are you sure you want to allocate KSh ${amount}?`;
+
+                if (confirm(msg)) {
+                    form.submit();  // submit now
+                } else {
+                    alert("Action cancelled.");
+                }
+            })
+            .catch(error => {
+                console.error(error);
+                alert("Error retrieving student balance.");
+            });
+    });
+});
+</script>
+
 {% endblock %}

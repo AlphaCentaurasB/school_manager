@@ -1,0 +1,371 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>School Manager</title>
+
+  <link rel="stylesheet" href="{% static 'landing/css/home.css' %}">
+  <script defer src="{% static 'landing/js/home.js' %}"></script>
+
+  <!-- ✅ Readability overrides for dark background images -->
+  <style>
+    /* Brighten default text system without rewriting your main CSS file */
+    :root{
+      --text: #f3f6ff;
+      --muted: rgba(243,246,255,.78);
+      --stroke: rgba(255,255,255,.18);
+    }
+
+    /* Make sure core text shows bright */
+    body{ color: var(--text); }
+
+    /* Improve small UI elements contrast */
+    .topbar{ background: rgba(0,0,0,.22); }
+    .toplink{ background: rgba(255,255,255,.06); }
+    .navlinks a{ color: rgba(243,246,255,.80); }
+    .navlinks a:hover{ color: #ffffff; background: rgba(255,255,255,.10); }
+
+    /* Cards and pills: slightly brighter for readability */
+    .pill{ background: rgba(0,0,0,.22); border-color: rgba(255,255,255,.16); color: rgba(243,246,255,.86); }
+    .metric, .feature, .card{ background: rgba(0,0,0,.18); border-color: rgba(255,255,255,.14); }
+
+    /* Make the overlay darker since background images are dark, but keep it subtle */
+    .bg-overlay{
+      background:
+        radial-gradient(1200px 800px at 10% 0%, rgba(35,211,168,.12), transparent 55%),
+        radial-gradient(1000px 700px at 90% 10%, rgba(106,169,255,.10), transparent 58%),
+        linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.70));
+    }
+
+    /* Ensure footer text stays readable */
+    .footer{ background: rgba(0,0,0,.45); }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ Global background slider (local static images) -->
+  <div class="bg-slider" aria-hidden="true">
+    <div class="bg-slide active"
+         style="background-image: url('{% static "landing/img/image1.png" %}');"></div>
+    <div class="bg-slide"
+         style="background-image: url('{% static "landing/img/image2.png" %}');"></div>
+    <div class="bg-slide"
+         style="background-image: url('{% static "landing/img/image5.png" %}');"></div>
+  </div>
+  <!-- ✅ Must exist for global background readability (your CSS uses it) -->
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+
+  <!-- Top utility bar (small) -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span>📍 Nairobi</span>
+        <span>✉️ info@schoolmanager.com</span>
+      </div>
+      <div class="topbar-right">
+        <a class="toplink" href="/portal/">Portal</a>
+        <a class="toplink" href="/portal/login/">Login</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo">SM</div>
+        <div class="brand-text">
+          <div class="brand-title">School Manager</div>
+          <div class="brand-sub">Students • Teachers • Finance</div>
+        </div>
+      </div>
+
+      <nav class="navlinks" id="navlinks">
+        <a href="#about">About</a>
+        <a href="#modules">Modules</a>
+        <a href="#news">News</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-ghost" href="/portal/">Open Portal</a>
+        <a class="btn btn-solid" href="/portal/login/">Login</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO SLIDER -->
+  <section class="hero">
+    <div class="container hero-grid">
+
+      <div class="hero-left">
+        <div class="pill">Modern School Management</div>
+        <h1>Run academics, staff, and fees in one secure system.</h1>
+        <p class="lead">
+          Fast dashboards for Students, Teachers, and Accountants — with timetables and payments integrated.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-solid btn-lg" href="/portal/login/">Login</a>
+          <a class="btn btn-ghost btn-lg" href="#modules">Explore Modules</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric"><div class="num">2100+</div><div class="lbl">Students</div></div>
+          <div class="metric"><div class="num">235+</div><div class="lbl">Staff</div></div>
+          <div class="metric"><div class="num">95%</div><div class="lbl">Attendance</div></div>
+          <div class="metric"><div class="num">24/7</div><div class="lbl">Access</div></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="slider" id="slider">
+          <div class="slides">
+            <div class="slide active" style="background-image: url('{% static "landing/img/image4.png" %}');"></div>
+            <div class="slide" style="background-image: url('{% static "landing/img/image2.png" %}');"></div>
+            <div class="slide" style="background-image: url('{% static "landing/img/image3.png" %}');"></div>
+            <div class="slide" style="background-image: url('{% static "landing/img/image4.png" %}');"></div>
+            <div class="slide" style="background-image: url('{% static "landing/img/image5.png" %}');"></div>
+          </div>
+
+          <div class="slider-ui">
+            <button class="iconbtn" id="prev" aria-label="Previous">‹</button>
+            <button class="iconbtn" id="next" aria-label="Next">›</button>
+            <div class="dots" id="dots"></div>
+          </div>
+
+          <div class="glass-card">
+            <div class="gc-title">Admissions open</div>
+            <div class="gc-body">Apply online, track approvals, and onboard students quickly.</div>
+            <a class="gc-link" href="#contact">Request demo →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container two-col">
+      <div>
+        <h2>Built for real school workflows</h2>
+        <p class="muted">
+          This system separates roles cleanly — Students, Teachers, Accountants — while keeping everything connected:
+          academics, timetable, and payments. Secure by design, fast to use.
+        </p>
+
+        <div class="feature-row">
+          <div class="feature">
+            <div class="fi">🔒</div>
+            <div>
+              <div class="ft">Role-based access</div>
+              <div class="fd">Each user sees only what they should.</div>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="fi">⚡</div>
+            <div>
+              <div class="ft">Quick dashboards</div>
+              <div class="fd">Less clicking, more clarity.</div>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="fi">🧾</div>
+            <div>
+              <div class="ft">Fees & payments</div>
+              <div class="fd">Track balances and transactions.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card media-card">
+        <img src="{% static 'landing/img/image5.png' %}" alt="School" />
+        <div class="media-overlay">
+          <div class="big">Trusted by modern schools</div>
+          <div class="small">Simple • Secure • Scalable</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULES -->
+  <section class="section alt" id="modules">
+    <div class="container">
+      <div class="section-head">
+        <h2>Core modules</h2>
+        <p class="muted">Designed like your samples: clean cards, bold headings, strong spacing.</p>
+      </div>
+
+      <div class="grid cards-6">
+        <div class="card">
+          <div class="ci">🎓</div>
+          <div class="ct">Students</div>
+          <div class="cd">Profiles, results, and student portal views.</div>
+        </div>
+        <div class="card">
+          <div class="ci">🧑‍🏫</div>
+          <div class="ct">Teachers</div>
+          <div class="cd">Class tools, student lists, academic actions.</div>
+        </div>
+        <div class="card">
+          <div class="ci">💼</div>
+          <div class="ct">Accountant</div>
+          <div class="cd">Fees, balances, payments, reports.</div>
+        </div>
+        <div class="card">
+          <div class="ci">📅</div>
+          <div class="ct">Timetable</div>
+          <div class="cd">Schedules that actually match reality.</div>
+        </div>
+        <div class="card">
+          <div class="ci">💳</div>
+          <div class="ct">Payments</div>
+          <div class="cd">Payment integration logic & receipts.</div>
+        </div>
+        <div class="card">
+          <div class="ci">🧠</div>
+          <div class="ct">Academics</div>
+          <div class="cd">Terms, subjects, and academic structure.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head split">
+        <div>
+          <h2>School news & updates</h2>
+          <p class="muted">A clean “magazine” layout like your samples.</p>
+        </div>
+        <a class="link" href="#">View all →</a>
+      </div>
+
+      <div class="grid cards-3">
+        <article class="card news-card">
+          <img src="{% static 'landing/img/image6.jpg' %}" alt="News" />
+          <div class="news-body">
+            <div class="tag">Students</div>
+            <h3>New term onboarding checklist</h3>
+            <p class="muted">Everything learners and parents should prepare before opening day.</p>
+          </div>
+        </article>
+
+        <article class="card news-card">
+          <img src="{% static 'landing/img/image1.png' %}" alt="News" />
+          <div class="news-body">
+            <div class="tag">Teachers</div>
+            <h3>Continuous assessment updates</h3>
+            <p class="muted">New grading workflow and reporting timelines for this term.</p>
+          </div>
+        </article>
+
+        <article class="card news-card">
+          <img src="{% static 'landing/img/image2.png' %}" alt="News" />
+          <div class="news-body">
+            <div class="tag">Events</div>
+            <h3>Academic clinic week</h3>
+            <p class="muted">Meet teachers, review progress, and set goals for the next month.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" id="contact">
+    <div class="container cta-inner">
+      <div>
+        <h2>Want this running for your school?</h2>
+        <p>Get a quick demo, role setup, and deployment guidance.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-solid btn-lg" href="/portal/login/">Login</a>
+        <a class="btn btn-ghost btn-lg" href="mailto:info@schoolmanager.com">Email us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="section alt" id="events">
+    <div class="container">
+      <div class="section-head split">
+        <div>
+          <h2>Upcoming events</h2>
+          <p class="muted">Cards with dates like your samples.</p>
+        </div>
+        <a class="link" href="#">View calendar →</a>
+      </div>
+
+      <div class="grid cards-3">
+        <div class="card event-card">
+          <div class="datebox"><div class="d">12</div><div class="m">DEC</div></div>
+          <div>
+            <div class="ct">Parents meeting</div>
+            <div class="muted">Progress review and Q&amp;A with class teachers.</div>
+          </div>
+        </div>
+        <div class="card event-card">
+          <div class="datebox"><div class="d">15</div><div class="m">DEC</div></div>
+          <div>
+            <div class="ct">Sports day</div>
+            <div class="muted">Inter-house competitions and awards.</div>
+          </div>
+        </div>
+        <div class="card event-card">
+          <div class="datebox"><div class="d">20</div><div class="m">DEC</div></div>
+          <div>
+            <div class="ct">Library workshop</div>
+            <div class="muted">Study skills & research basics for candidates.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div>
+        <div class="brand mini">
+          <div class="logo">SM</div>
+          <div class="brand-title">School Manager</div>
+        </div>
+        <p class="muted">A modern school management system built with Django.</p>
+      </div>
+
+      <div class="foot-col">
+        <div class="foot-head">Quick links</div>
+        <a href="/portal/">Portal</a>
+        <a href="/portal/login/">Login</a>
+        <a href="#modules">Modules</a>
+      </div>
+
+      <div class="foot-col">
+        <div class="foot-head">Modules</div>
+        <a href="/students/">Students</a>
+        <a href="/teachers/">Teachers</a>
+        <a href="/accountant/">Accountant</a>
+      </div>
+
+      <div class="foot-col">
+        <div class="foot-head">Contact</div>
+        <span class="muted">info@schoolmanager.com</span>
+        <span class="muted">+254 700 000 000</span>
+      </div>
+    </div>
+    <div class="container foot-bottom">
+      <span class="muted">© {{ now|default:"2026" }} School Manager. All rights reserved.</span>
+      <span class="muted">Images: Local static</span>
+    </div>
+  </footer>
+
+</body>
+</html>

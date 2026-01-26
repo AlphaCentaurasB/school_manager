@@ -1,0 +1,53 @@
+/* ==============================================
+   static/timetable/timetable.css (FULL)
+   ============================================== */
+
+/* Base table styling */
+.timetable-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+table.timetable-table th,
+table.timetable-table td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+table.timetable-table th {
+  background-color: #f1f1f1;
+  font-weight: bold;
+}
+
+/* Highlight double lessons */
+.double-lesson {
+  background-color: #e6f7ff !important;
+  border-left: 3px solid #00aaff !important;
+}
+
+/* Empty periods */
+.empty-period {
+  color: #999;
+  font-style: italic;
+}
+
+/* Teacher name style */
+.teacher-name {
+  color: #333;
+  font-size: 0.85rem;
+}
+
+/* Subject name */
+.subject-name {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Time range */
+.time-range {
+  color: #666;
+  font-size: 0.8rem;
+}

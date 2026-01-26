@@ -1,0 +1,118 @@
+{% load static %}
+{% load timetable_extras %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title|default:"Timetable" }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body { background: #f3f5f8; }
+    .hero { background: linear-gradient(90deg,#0d6efd,#6f42c1); color:#fff; padding: 18px 18px; border-radius: 10px; margin: 18px 0; }
+    .day-col { background:#ffffff; border-radius:10px; box-shadow:0 2px 10px rgba(0,0,0,.06); padding: 12px; min-height: 220px; }
+    .badge-day { font-size:.8rem; }
+    .lesson {
+      border-left: 4px solid #0d6efd; background:#f8f9fa; border-radius:8px;
+      padding:10px 12px; margin-bottom:10px;
+    }
+    .lesson small { color:#6c757d; }
+    .header-row { font-weight:600; color:#34435b; }
+  </style>
+</head>
+<body>
+<div class="container py-3">
+  <div class="hero">
+    <div class="d-flex justify-content-between align-items-center">
+      <div>
+        <h5 class="mb-1">{{ title }}</h5>
+        {% if active_term %}<div>Active Term: <strong>{{ active_term.name }}</strong></div>{% endif %}
+        {% if classroom %}<div>Class: <strong>{{ classroom.name }}</strong></div>{% endif %}
+        {% if teacher %}<div>Teacher: <strong>{{ teacher.first_name }} {{ teacher.last_name }}</strong></div>{% endif %}
+      </div>
+      <div class="text-end">
+        <a class="btn btn-light btn-sm me-2" href="{% url 'timetable_home' %}">
+          <i class="bi bi-house"></i> Home
+        </a>
+        {% if classroom %}
+          <a class="btn btn-warning btn-sm" href="{% url 'class_timetable' classroom.id %}">
+            <i class="bi bi-arrow-clockwise"></i> Refresh
+          </a>
+        {% elif teacher %}
+          <a class="btn btn-warning btn-sm" href="{% url 'teacher_timetable' teacher.id %}">
+            <i class="bi bi-arrow-clockwise"></i> Refresh
+          </a>
+        {% else %}
+          <a class="btn btn-warning btn-sm" href="{% url 'student_timetable' %}">
+            <i class="bi bi-arrow-clockwise"></i> Refresh
+          </a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <!-- Timetable Grid -->
+  <div class="row g-3">
+    {% for day_choice in days %}
+      {% with day_val=day_choice.value %}
+      <div class="col-md-6 col-lg-4">
+        <div class="day-col">
+          <div class="d-flex justify-content-between align-items-center mb-2 header-row">
+            <span>{{ day_choice.label }}</span>
+            <span class="badge rounded-pill text-bg-primary badge-day">
+              {{ grid|default:{}|dictsort:"0" }} <!-- filler to avoid empty -->
+            </span>
+          </div>
+
+          {% if grid and grid.day_val %}
+            {# Not directly indexable with dot-notation; use a workaround: #}
+          {% endif %}
+
+          {% for lesson in grid|default:{}|dictsort:"0" %}
+            {# We'll just iterate directly below per day to keep it simple #}
+          {% endfor %}
+
+          {% for lesson in grid|get_item:day_val %}
+            <div class="lesson">
+              <div class="fw-semibold">
+                {{ lesson.subject.name }}
+                <span class="text-muted">• {{ lesson.start_time }}–{{ lesson.end_time }}</span>
+              </div>
+              <small>
+                {{ lesson.teacher.first_name }} {{ lesson.teacher.last_name }}
+                {% if lesson.location %} • Room: {{ lesson.location }}{% endif %}
+              </small>
+              {% if lesson.notes %}
+                <div><small class="text-muted">{{ lesson.notes }}</small></div>
+              {% endif %}
+            </div>
+          {% empty %}
+            <div class="text-muted">No lessons scheduled.</div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endwith %}
+    {% endfor %}
+  </div>
+
+  <div class="mt-4">
+    <a class="btn btn-outline-secondary btn-sm" href="{% url 'student_dashboard' %}">
+      <i class="bi bi-arrow-left-circle"></i> Back to Student Dashboard
+    </a>
+  </div>
+</div>
+
+<!-- Simple template filter to index dict by key -->
+{% comment %}
+  Add this tiny filter once in a templatetag file if you prefer:
+  But to keep this template self-contained, we’ll inject a tiny js workaround below.
+{% endcomment %}
+
+<script>
+  // No JS needed for static render; server fills content.
+</script>
+</body>
+</html>

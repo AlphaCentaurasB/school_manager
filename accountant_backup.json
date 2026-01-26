@@ -1,0 +1,4924 @@
+[
+{
+    "model": "accountant.feetype",
+    "pk": 1,
+    "fields": {
+        "name": "Tuition",
+        "is_compulsory": true,
+        "priority": 4
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 2,
+    "fields": {
+        "name": "Meals",
+        "is_compulsory": true,
+        "priority": 1
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 3,
+    "fields": {
+        "name": "Trip",
+        "is_compulsory": false,
+        "priority": 10
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 4,
+    "fields": {
+        "name": "Transport",
+        "is_compulsory": false,
+        "priority": 5
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 5,
+    "fields": {
+        "name": "Swimming",
+        "is_compulsory": true,
+        "priority": 9
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 6,
+    "fields": {
+        "name": "Computer",
+        "is_compulsory": true,
+        "priority": 2
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 7,
+    "fields": {
+        "name": "First Aid",
+        "is_compulsory": true,
+        "priority": 8
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 8,
+    "fields": {
+        "name": "Activity",
+        "is_compulsory": true,
+        "priority": 6
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 9,
+    "fields": {
+        "name": "Exam",
+        "is_compulsory": true,
+        "priority": 3
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 10,
+    "fields": {
+        "name": "Remedial",
+        "is_compulsory": true,
+        "priority": 7
+    }
+},
+{
+    "model": "accountant.feetype",
+    "pk": 12,
+    "fields": {
+        "name": "Strike",
+        "is_compulsory": true,
+        "priority": 11
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 1,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 2,
+        "amount": "5000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 2,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 1,
+        "amount": "15000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 3,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 3,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 4,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 8,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 5,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 6,
+        "amount": "1700.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 6,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 9,
+        "amount": "700.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 7,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 7,
+        "amount": "600.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 8,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 2,
+        "amount": "5000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 9,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 5,
+        "amount": "1500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 10,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 4,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 11,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 3,
+        "amount": "3000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 12,
+    "fields": {
+        "classroom": 2,
+        "fee_type": 1,
+        "amount": "14500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 14,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 8,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 15,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 6,
+        "amount": "1500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 16,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 9,
+        "amount": "1200.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 17,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 7,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 18,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 2,
+        "amount": "5000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 19,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 10,
+        "amount": "1500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 20,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 5,
+        "amount": "700.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 21,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 4,
+        "amount": "2000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 22,
+    "fields": {
+        "classroom": 3,
+        "fee_type": 3,
+        "amount": "3000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 23,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 8,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 24,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 6,
+        "amount": "1800.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 25,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 9,
+        "amount": "2000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 26,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 7,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 27,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 2,
+        "amount": "5000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 28,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 10,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 29,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 5,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 30,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 4,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 31,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 3,
+        "amount": "1600.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 32,
+    "fields": {
+        "classroom": 4,
+        "fee_type": 1,
+        "amount": "15500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 33,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 8,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 34,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 6,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 35,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 9,
+        "amount": "2700.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 36,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 7,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 37,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 2,
+        "amount": "5000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 38,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 10,
+        "amount": "2800.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 39,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 5,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 40,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 4,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 41,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 3,
+        "amount": "3000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 42,
+    "fields": {
+        "classroom": 5,
+        "fee_type": 1,
+        "amount": "16800.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 43,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 1,
+        "amount": "17000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 44,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 3,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 45,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 4,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 46,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 5,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 47,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 10,
+        "amount": "3000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 48,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 2,
+        "amount": "5500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 49,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 7,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 50,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 9,
+        "amount": "2800.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 51,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 6,
+        "amount": "2000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 52,
+    "fields": {
+        "classroom": 6,
+        "fee_type": 8,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 53,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 8,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 54,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 6,
+        "amount": "2000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 55,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 9,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 56,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 7,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 57,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 2,
+        "amount": "6000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 58,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 10,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 59,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 5,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 60,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 4,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 61,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 3,
+        "amount": "3000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 62,
+    "fields": {
+        "classroom": 7,
+        "fee_type": 1,
+        "amount": "18950.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 63,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 8,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 64,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 8,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 65,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 6,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 66,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 6,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 67,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 9,
+        "amount": "3000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 68,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 9,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 69,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 7,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 70,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 7,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 71,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 2,
+        "amount": "5000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 72,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 2,
+        "amount": "5000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 73,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 10,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 74,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 10,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 75,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 5,
+        "amount": "1200.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 76,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 5,
+        "amount": "1200.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 77,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 4,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 78,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 4,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 79,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 3,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 80,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 3,
+        "amount": "3500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 81,
+    "fields": {
+        "classroom": 8,
+        "fee_type": 1,
+        "amount": "18000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 82,
+    "fields": {
+        "classroom": 9,
+        "fee_type": 1,
+        "amount": "18500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 83,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 8,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 84,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 6,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 85,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 9,
+        "amount": "2000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 86,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 7,
+        "amount": "1000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 87,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 10,
+        "amount": "500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 88,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 5,
+        "amount": "1200.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 89,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 4,
+        "amount": "2500.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 90,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 1,
+        "amount": "11000.00"
+    }
+},
+{
+    "model": "accountant.gradefeestructure",
+    "pk": 91,
+    "fields": {
+        "classroom": 1,
+        "fee_type": 12,
+        "amount": "7900.00"
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 11,
+    "fields": {
+        "student": 13,
+        "fee_type": null,
+        "amount": "3000.00",
+        "date": "2025-10-06T14:05:46.949Z",
+        "recorded_by": 1,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 12,
+    "fields": {
+        "student": 17,
+        "fee_type": 10,
+        "amount": "100.00",
+        "date": "2025-10-06T14:23:52.436Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 13,
+    "fields": {
+        "student": 2,
+        "fee_type": 9,
+        "amount": "500.00",
+        "date": "2025-10-07T06:03:45.960Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 14,
+    "fields": {
+        "student": 7,
+        "fee_type": 1,
+        "amount": "10500.00",
+        "date": "2025-10-07T07:26:18.186Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 15,
+    "fields": {
+        "student": 2,
+        "fee_type": 8,
+        "amount": "100.00",
+        "date": "2025-10-07T08:08:42.481Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 17,
+    "fields": {
+        "student": 13,
+        "fee_type": 8,
+        "amount": "12000.00",
+        "date": "2025-10-07T08:11:45.543Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 19,
+    "fields": {
+        "student": 17,
+        "fee_type": 8,
+        "amount": "750.00",
+        "date": "2025-10-07T10:43:11.669Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 20,
+    "fields": {
+        "student": 17,
+        "fee_type": 1,
+        "amount": "10.00",
+        "date": "2025-10-07T10:43:33.074Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 21,
+    "fields": {
+        "student": 17,
+        "fee_type": 9,
+        "amount": "1000.00",
+        "date": "2025-10-07T11:21:17.653Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 22,
+    "fields": {
+        "student": 8,
+        "fee_type": 6,
+        "amount": "1000.00",
+        "date": "2025-10-07T15:04:25.652Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 23,
+    "fields": {
+        "student": 4,
+        "fee_type": 6,
+        "amount": "1000.00",
+        "date": "2025-10-11T08:13:48.877Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 24,
+    "fields": {
+        "student": 14,
+        "fee_type": 6,
+        "amount": "500.00",
+        "date": "2025-10-11T08:24:13.335Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 25,
+    "fields": {
+        "student": 3,
+        "fee_type": 9,
+        "amount": "200.00",
+        "date": "2025-10-11T08:27:13.282Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 26,
+    "fields": {
+        "student": 15,
+        "fee_type": 1,
+        "amount": "9000.00",
+        "date": "2025-10-11T08:47:00.589Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 27,
+    "fields": {
+        "student": 3,
+        "fee_type": 4,
+        "amount": "2000.00",
+        "date": "2025-10-11T08:48:53.781Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 28,
+    "fields": {
+        "student": 3,
+        "fee_type": 7,
+        "amount": "450.00",
+        "date": "2025-10-11T08:52:10.912Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 29,
+    "fields": {
+        "student": 1,
+        "fee_type": 8,
+        "amount": "100.00",
+        "date": "2025-10-11T09:01:20.383Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 30,
+    "fields": {
+        "student": 17,
+        "fee_type": 2,
+        "amount": "230.00",
+        "date": "2025-10-11T09:47:26.789Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 31,
+    "fields": {
+        "student": 17,
+        "fee_type": 2,
+        "amount": "480.00",
+        "date": "2025-10-11T09:47:37.019Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 32,
+    "fields": {
+        "student": 10,
+        "fee_type": 2,
+        "amount": "75.00",
+        "date": "2025-10-11T09:47:45.228Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 33,
+    "fields": {
+        "student": 16,
+        "fee_type": 2,
+        "amount": "300.00",
+        "date": "2025-10-11T09:48:15.659Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 34,
+    "fields": {
+        "student": 4,
+        "fee_type": 1,
+        "amount": "100.00",
+        "date": "2025-10-11T14:15:28.014Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 37,
+    "fields": {
+        "student": 11,
+        "fee_type": 4,
+        "amount": "400.00",
+        "date": "2025-10-12T09:13:32.103Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 39,
+    "fields": {
+        "student": 16,
+        "fee_type": 1,
+        "amount": "10000.00",
+        "date": "2025-10-13T19:08:44.520Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 40,
+    "fields": {
+        "student": 16,
+        "fee_type": 6,
+        "amount": "1000.00",
+        "date": "2025-10-13T19:09:24.793Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 41,
+    "fields": {
+        "student": 12,
+        "fee_type": 1,
+        "amount": "500.00",
+        "date": "2025-10-14T07:56:25.697Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 42,
+    "fields": {
+        "student": 3,
+        "fee_type": 1,
+        "amount": "1000.00",
+        "date": "2025-10-14T16:22:36.534Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 43,
+    "fields": {
+        "student": 1,
+        "fee_type": 2,
+        "amount": "4000.00",
+        "date": "2025-10-17T16:55:26.337Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 46,
+    "fields": {
+        "student": 17,
+        "fee_type": 1,
+        "amount": "8566.00",
+        "date": "2025-10-17T19:07:13.218Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 47,
+    "fields": {
+        "student": 20,
+        "fee_type": 1,
+        "amount": "12000.00",
+        "date": "2025-10-17T19:12:18.109Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 48,
+    "fields": {
+        "student": 7,
+        "fee_type": 8,
+        "amount": "1000.00",
+        "date": "2025-11-03T05:53:59.986Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 49,
+    "fields": {
+        "student": 15,
+        "fee_type": 1,
+        "amount": "8000.00",
+        "date": "2025-11-03T11:40:20.404Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 50,
+    "fields": {
+        "student": 11,
+        "fee_type": 1,
+        "amount": "6700.00",
+        "date": "2025-11-04T05:18:09.503Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 62,
+    "fields": {
+        "student": 7,
+        "fee_type": 1,
+        "amount": "6500.00",
+        "date": "2025-11-04T07:21:10.367Z",
+        "recorded_by": 9,
+        "term": null
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 64,
+    "fields": {
+        "student": 19,
+        "fee_type": null,
+        "amount": "27000.00",
+        "date": "2025-11-04T07:29:31.998Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 65,
+    "fields": {
+        "student": 19,
+        "fee_type": 1,
+        "amount": "18950.00",
+        "date": "2025-11-04T07:29:32.046Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 66,
+    "fields": {
+        "student": 19,
+        "fee_type": 9,
+        "amount": "2500.00",
+        "date": "2025-11-04T07:29:32.048Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 67,
+    "fields": {
+        "student": 19,
+        "fee_type": 2,
+        "amount": "5550.00",
+        "date": "2025-11-04T07:29:32.049Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 73,
+    "fields": {
+        "student": 10,
+        "fee_type": null,
+        "amount": "31325.00",
+        "date": "2025-11-04T07:39:54.116Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 74,
+    "fields": {
+        "student": 10,
+        "fee_type": 1,
+        "amount": "15000.00",
+        "date": "2025-11-04T07:39:54.139Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 75,
+    "fields": {
+        "student": 10,
+        "fee_type": 9,
+        "amount": "1200.00",
+        "date": "2025-11-04T07:39:54.140Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 76,
+    "fields": {
+        "student": 10,
+        "fee_type": 2,
+        "amount": "4925.00",
+        "date": "2025-11-04T07:39:54.141Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 77,
+    "fields": {
+        "student": 10,
+        "fee_type": 6,
+        "amount": "1500.00",
+        "date": "2025-11-04T07:39:54.142Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 78,
+    "fields": {
+        "student": 10,
+        "fee_type": 7,
+        "amount": "500.00",
+        "date": "2025-11-04T07:39:54.143Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 79,
+    "fields": {
+        "student": 10,
+        "fee_type": 10,
+        "amount": "1500.00",
+        "date": "2025-11-04T07:39:54.143Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 80,
+    "fields": {
+        "student": 10,
+        "fee_type": 5,
+        "amount": "700.00",
+        "date": "2025-11-04T07:39:54.144Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 81,
+    "fields": {
+        "student": 10,
+        "fee_type": 4,
+        "amount": "2000.00",
+        "date": "2025-11-04T07:39:54.145Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 82,
+    "fields": {
+        "student": 10,
+        "fee_type": 3,
+        "amount": "3000.00",
+        "date": "2025-11-04T07:39:54.147Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 83,
+    "fields": {
+        "student": 10,
+        "fee_type": 8,
+        "amount": "1000.00",
+        "date": "2025-11-04T07:39:54.147Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 84,
+    "fields": {
+        "student": 4,
+        "fee_type": null,
+        "amount": "20100.00",
+        "date": "2025-11-04T07:43:45.677Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 85,
+    "fields": {
+        "student": 4,
+        "fee_type": 1,
+        "amount": "14900.00",
+        "date": "2025-11-04T07:43:45.712Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 86,
+    "fields": {
+        "student": 4,
+        "fee_type": 9,
+        "amount": "1200.00",
+        "date": "2025-11-04T07:43:45.713Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 87,
+    "fields": {
+        "student": 4,
+        "fee_type": 2,
+        "amount": "4000.00",
+        "date": "2025-11-04T07:43:45.714Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 88,
+    "fields": {
+        "student": 9,
+        "fee_type": null,
+        "amount": "13579.00",
+        "date": "2025-11-04T08:30:32.592Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 89,
+    "fields": {
+        "student": 9,
+        "fee_type": 1,
+        "amount": "13579.00",
+        "date": "2025-11-04T08:30:32.617Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 90,
+    "fields": {
+        "student": 1,
+        "fee_type": null,
+        "amount": "21600.00",
+        "date": "2025-11-04T08:44:29.737Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 91,
+    "fields": {
+        "student": 1,
+        "fee_type": 2,
+        "amount": "1000.00",
+        "date": "2025-11-04T08:44:29.756Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 92,
+    "fields": {
+        "student": 1,
+        "fee_type": 6,
+        "amount": "1000.00",
+        "date": "2025-11-04T08:44:29.757Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 93,
+    "fields": {
+        "student": 1,
+        "fee_type": 9,
+        "amount": "2000.00",
+        "date": "2025-11-04T08:44:29.757Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 94,
+    "fields": {
+        "student": 1,
+        "fee_type": 1,
+        "amount": "11000.00",
+        "date": "2025-11-04T08:44:29.758Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 95,
+    "fields": {
+        "student": 1,
+        "fee_type": 4,
+        "amount": "2500.00",
+        "date": "2025-11-04T08:44:29.758Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 96,
+    "fields": {
+        "student": 1,
+        "fee_type": 8,
+        "amount": "400.00",
+        "date": "2025-11-04T08:44:29.759Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 97,
+    "fields": {
+        "student": 1,
+        "fee_type": 10,
+        "amount": "500.00",
+        "date": "2025-11-04T08:44:29.759Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 98,
+    "fields": {
+        "student": 1,
+        "fee_type": 7,
+        "amount": "1000.00",
+        "date": "2025-11-04T08:44:29.761Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 99,
+    "fields": {
+        "student": 1,
+        "fee_type": 5,
+        "amount": "1200.00",
+        "date": "2025-11-04T08:44:29.761Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 100,
+    "fields": {
+        "student": 1,
+        "fee_type": 3,
+        "amount": "1000.00",
+        "date": "2025-11-04T08:44:29.761Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 101,
+    "fields": {
+        "student": 21,
+        "fee_type": null,
+        "amount": "38000.00",
+        "date": "2025-11-04T09:22:04.565Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 102,
+    "fields": {
+        "student": 21,
+        "fee_type": 2,
+        "amount": "5000.00",
+        "date": "2025-11-04T09:22:04.605Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 103,
+    "fields": {
+        "student": 21,
+        "fee_type": 6,
+        "amount": "2500.00",
+        "date": "2025-11-04T09:22:04.607Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 104,
+    "fields": {
+        "student": 21,
+        "fee_type": 9,
+        "amount": "3000.00",
+        "date": "2025-11-04T09:22:04.609Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 105,
+    "fields": {
+        "student": 21,
+        "fee_type": 1,
+        "amount": "18000.00",
+        "date": "2025-11-04T09:22:04.609Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 106,
+    "fields": {
+        "student": 21,
+        "fee_type": 4,
+        "amount": "3500.00",
+        "date": "2025-11-04T09:22:04.609Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 107,
+    "fields": {
+        "student": 21,
+        "fee_type": 8,
+        "amount": "1000.00",
+        "date": "2025-11-04T09:22:04.609Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 108,
+    "fields": {
+        "student": 21,
+        "fee_type": 10,
+        "amount": "3500.00",
+        "date": "2025-11-04T09:22:04.609Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 109,
+    "fields": {
+        "student": 21,
+        "fee_type": 7,
+        "amount": "500.00",
+        "date": "2025-11-04T09:22:04.609Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 110,
+    "fields": {
+        "student": 21,
+        "fee_type": 5,
+        "amount": "1000.00",
+        "date": "2025-11-04T09:22:04.609Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 111,
+    "fields": {
+        "student": 3,
+        "fee_type": null,
+        "amount": "25000.00",
+        "date": "2025-11-04T09:55:16.072Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 112,
+    "fields": {
+        "student": 3,
+        "fee_type": 2,
+        "amount": "5000.00",
+        "date": "2025-11-04T09:55:16.105Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 113,
+    "fields": {
+        "student": 3,
+        "fee_type": 6,
+        "amount": "1700.00",
+        "date": "2025-11-04T09:55:16.107Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 114,
+    "fields": {
+        "student": 3,
+        "fee_type": 9,
+        "amount": "500.00",
+        "date": "2025-11-04T09:55:16.111Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 115,
+    "fields": {
+        "student": 3,
+        "fee_type": 1,
+        "amount": "13500.00",
+        "date": "2025-11-04T09:55:16.112Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 116,
+    "fields": {
+        "student": 3,
+        "fee_type": 4,
+        "amount": "500.00",
+        "date": "2025-11-04T09:55:16.114Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 117,
+    "fields": {
+        "student": 3,
+        "fee_type": 8,
+        "amount": "500.00",
+        "date": "2025-11-04T09:55:16.116Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 118,
+    "fields": {
+        "student": 3,
+        "fee_type": 7,
+        "amount": "150.00",
+        "date": "2025-11-04T09:55:16.118Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 119,
+    "fields": {
+        "student": 3,
+        "fee_type": 5,
+        "amount": "1500.00",
+        "date": "2025-11-04T09:55:16.120Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 120,
+    "fields": {
+        "student": 3,
+        "fee_type": 3,
+        "amount": "1650.00",
+        "date": "2025-11-04T09:55:16.121Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 121,
+    "fields": {
+        "student": 5,
+        "fee_type": null,
+        "amount": "12000.00",
+        "date": "2025-11-04T10:52:59.480Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 122,
+    "fields": {
+        "student": 5,
+        "fee_type": 2,
+        "amount": "5000.00",
+        "date": "2025-11-04T10:52:59.507Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 123,
+    "fields": {
+        "student": 5,
+        "fee_type": 6,
+        "amount": "1000.00",
+        "date": "2025-11-04T10:52:59.507Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 124,
+    "fields": {
+        "student": 5,
+        "fee_type": 9,
+        "amount": "2000.00",
+        "date": "2025-11-04T10:52:59.507Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 125,
+    "fields": {
+        "student": 5,
+        "fee_type": 1,
+        "amount": "4000.00",
+        "date": "2025-11-04T10:52:59.507Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 126,
+    "fields": {
+        "student": 14,
+        "fee_type": null,
+        "amount": "22110.00",
+        "date": "2025-11-04T10:53:10.580Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 127,
+    "fields": {
+        "student": 14,
+        "fee_type": 2,
+        "amount": "5500.00",
+        "date": "2025-11-04T10:53:10.606Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 128,
+    "fields": {
+        "student": 14,
+        "fee_type": 6,
+        "amount": "1500.00",
+        "date": "2025-11-04T10:53:10.606Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 129,
+    "fields": {
+        "student": 14,
+        "fee_type": 9,
+        "amount": "2800.00",
+        "date": "2025-11-04T10:53:10.606Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 130,
+    "fields": {
+        "student": 14,
+        "fee_type": 1,
+        "amount": "12310.00",
+        "date": "2025-11-04T10:53:10.622Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 131,
+    "fields": {
+        "student": 8,
+        "fee_type": null,
+        "amount": "7300.00",
+        "date": "2025-11-04T10:53:19.208Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 132,
+    "fields": {
+        "student": 8,
+        "fee_type": 2,
+        "amount": "5000.00",
+        "date": "2025-11-04T10:53:19.242Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 133,
+    "fields": {
+        "student": 8,
+        "fee_type": 6,
+        "amount": "700.00",
+        "date": "2025-11-04T10:53:19.244Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 134,
+    "fields": {
+        "student": 8,
+        "fee_type": 9,
+        "amount": "700.00",
+        "date": "2025-11-04T10:53:19.245Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 135,
+    "fields": {
+        "student": 8,
+        "fee_type": 1,
+        "amount": "900.00",
+        "date": "2025-11-04T10:53:19.246Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 136,
+    "fields": {
+        "student": 18,
+        "fee_type": null,
+        "amount": "1198.00",
+        "date": "2025-11-04T10:53:31.066Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 137,
+    "fields": {
+        "student": 18,
+        "fee_type": 2,
+        "amount": "1198.00",
+        "date": "2025-11-04T10:53:31.105Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 138,
+    "fields": {
+        "student": 12,
+        "fee_type": null,
+        "amount": "12700.00",
+        "date": "2025-11-04T12:33:24.907Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 139,
+    "fields": {
+        "student": 12,
+        "fee_type": 2,
+        "amount": "5000.00",
+        "date": "2025-11-04T12:33:24.937Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 140,
+    "fields": {
+        "student": 12,
+        "fee_type": 6,
+        "amount": "1800.00",
+        "date": "2025-11-04T12:33:24.938Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 141,
+    "fields": {
+        "student": 12,
+        "fee_type": 9,
+        "amount": "2000.00",
+        "date": "2025-11-04T12:33:24.939Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 142,
+    "fields": {
+        "student": 12,
+        "fee_type": 1,
+        "amount": "3900.00",
+        "date": "2025-11-04T12:33:24.939Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 143,
+    "fields": {
+        "student": 6,
+        "fee_type": null,
+        "amount": "28000.00",
+        "date": "2025-11-04T12:35:58.266Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 144,
+    "fields": {
+        "student": 6,
+        "fee_type": 2,
+        "amount": "5000.00",
+        "date": "2025-11-04T12:35:58.309Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 145,
+    "fields": {
+        "student": 6,
+        "fee_type": 6,
+        "amount": "1000.00",
+        "date": "2025-11-04T12:35:58.310Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 146,
+    "fields": {
+        "student": 6,
+        "fee_type": 9,
+        "amount": "2000.00",
+        "date": "2025-11-04T12:35:58.311Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 147,
+    "fields": {
+        "student": 6,
+        "fee_type": 1,
+        "amount": "11000.00",
+        "date": "2025-11-04T12:35:58.312Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 148,
+    "fields": {
+        "student": 6,
+        "fee_type": 4,
+        "amount": "2500.00",
+        "date": "2025-11-04T12:35:58.313Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 149,
+    "fields": {
+        "student": 6,
+        "fee_type": 8,
+        "amount": "500.00",
+        "date": "2025-11-04T12:35:58.315Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 150,
+    "fields": {
+        "student": 6,
+        "fee_type": 10,
+        "amount": "500.00",
+        "date": "2025-11-04T12:35:58.317Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 151,
+    "fields": {
+        "student": 6,
+        "fee_type": 7,
+        "amount": "1000.00",
+        "date": "2025-11-04T12:35:58.317Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 152,
+    "fields": {
+        "student": 6,
+        "fee_type": 5,
+        "amount": "1200.00",
+        "date": "2025-11-04T12:35:58.317Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 153,
+    "fields": {
+        "student": 6,
+        "fee_type": 3,
+        "amount": "3300.00",
+        "date": "2025-11-04T12:35:58.317Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 154,
+    "fields": {
+        "student": 2,
+        "fee_type": null,
+        "amount": "27600.00",
+        "date": "2025-11-04T12:38:03.472Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 155,
+    "fields": {
+        "student": 2,
+        "fee_type": 2,
+        "amount": "5000.00",
+        "date": "2025-11-04T12:38:03.515Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 156,
+    "fields": {
+        "student": 2,
+        "fee_type": 6,
+        "amount": "1000.00",
+        "date": "2025-11-04T12:38:03.517Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 157,
+    "fields": {
+        "student": 2,
+        "fee_type": 9,
+        "amount": "1500.00",
+        "date": "2025-11-04T12:38:03.518Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 158,
+    "fields": {
+        "student": 2,
+        "fee_type": 1,
+        "amount": "11000.00",
+        "date": "2025-11-04T12:38:03.520Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 159,
+    "fields": {
+        "student": 2,
+        "fee_type": 4,
+        "amount": "2500.00",
+        "date": "2025-11-04T12:38:03.521Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 160,
+    "fields": {
+        "student": 2,
+        "fee_type": 8,
+        "amount": "400.00",
+        "date": "2025-11-04T12:38:03.525Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 161,
+    "fields": {
+        "student": 2,
+        "fee_type": 10,
+        "amount": "500.00",
+        "date": "2025-11-04T12:38:03.527Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 162,
+    "fields": {
+        "student": 2,
+        "fee_type": 7,
+        "amount": "1000.00",
+        "date": "2025-11-04T12:38:03.528Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 163,
+    "fields": {
+        "student": 2,
+        "fee_type": 5,
+        "amount": "1200.00",
+        "date": "2025-11-04T12:38:03.529Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 164,
+    "fields": {
+        "student": 2,
+        "fee_type": 3,
+        "amount": "3500.00",
+        "date": "2025-11-04T12:38:03.530Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 165,
+    "fields": {
+        "student": 17,
+        "fee_type": null,
+        "amount": "29814.00",
+        "date": "2025-11-04T12:41:12.437Z",
+        "recorded_by": 9,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 166,
+    "fields": {
+        "student": 17,
+        "fee_type": 2,
+        "amount": "5290.00",
+        "date": "2025-11-04T12:41:12.467Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 167,
+    "fields": {
+        "student": 17,
+        "fee_type": 6,
+        "amount": "2000.00",
+        "date": "2025-11-04T12:41:12.469Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 168,
+    "fields": {
+        "student": 17,
+        "fee_type": 9,
+        "amount": "1500.00",
+        "date": "2025-11-04T12:41:12.470Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 169,
+    "fields": {
+        "student": 17,
+        "fee_type": 1,
+        "amount": "10374.00",
+        "date": "2025-11-04T12:41:12.470Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 170,
+    "fields": {
+        "student": 17,
+        "fee_type": 4,
+        "amount": "2500.00",
+        "date": "2025-11-04T12:41:12.470Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 171,
+    "fields": {
+        "student": 17,
+        "fee_type": 8,
+        "amount": "250.00",
+        "date": "2025-11-04T12:41:12.470Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 172,
+    "fields": {
+        "student": 17,
+        "fee_type": 10,
+        "amount": "3400.00",
+        "date": "2025-11-04T12:41:12.470Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 173,
+    "fields": {
+        "student": 17,
+        "fee_type": 7,
+        "amount": "500.00",
+        "date": "2025-11-04T12:41:12.470Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 174,
+    "fields": {
+        "student": 17,
+        "fee_type": 5,
+        "amount": "1000.00",
+        "date": "2025-11-04T12:41:12.470Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.payment",
+    "pk": 175,
+    "fields": {
+        "student": 17,
+        "fee_type": 3,
+        "amount": "3000.00",
+        "date": "2025-11-04T12:41:12.470Z",
+        "recorded_by": null,
+        "term": 1
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 8,
+    "fields": {
+        "student": 3,
+        "fee_type": 6,
+        "total_amount": "1700.00",
+        "amount_paid": "1700.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 9,
+    "fields": {
+        "student": 3,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 10,
+    "fields": {
+        "student": 3,
+        "fee_type": 9,
+        "total_amount": "700.00",
+        "amount_paid": "700.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 12,
+    "fields": {
+        "student": 3,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 13,
+    "fields": {
+        "student": 3,
+        "fee_type": 5,
+        "total_amount": "1500.00",
+        "amount_paid": "1500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 14,
+    "fields": {
+        "student": 3,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "2500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 15,
+    "fields": {
+        "student": 3,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "1650.00",
+        "balance": "1350.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 16,
+    "fields": {
+        "student": 3,
+        "fee_type": 1,
+        "total_amount": "14500.00",
+        "amount_paid": "14500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 17,
+    "fields": {
+        "student": 17,
+        "fee_type": 10,
+        "total_amount": "3500.00",
+        "amount_paid": "3500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 18,
+    "fields": {
+        "student": 2,
+        "fee_type": 9,
+        "total_amount": "2000.00",
+        "amount_paid": "2000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 19,
+    "fields": {
+        "student": 2,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 20,
+    "fields": {
+        "student": 2,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "3500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 21,
+    "fields": {
+        "student": 7,
+        "fee_type": 1,
+        "total_amount": "14500.00",
+        "amount_paid": "17000.00",
+        "balance": "-2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 22,
+    "fields": {
+        "student": 7,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "1000.00",
+        "balance": "-500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 23,
+    "fields": {
+        "student": 7,
+        "fee_type": 6,
+        "total_amount": "1700.00",
+        "amount_paid": "0.00",
+        "balance": "1700.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 24,
+    "fields": {
+        "student": 7,
+        "fee_type": 9,
+        "total_amount": "700.00",
+        "amount_paid": "0.00",
+        "balance": "700.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 25,
+    "fields": {
+        "student": 7,
+        "fee_type": 7,
+        "total_amount": "600.00",
+        "amount_paid": "0.00",
+        "balance": "600.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 26,
+    "fields": {
+        "student": 7,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "0.00",
+        "balance": "5000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 27,
+    "fields": {
+        "student": 7,
+        "fee_type": 5,
+        "total_amount": "1500.00",
+        "amount_paid": "0.00",
+        "balance": "1500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 28,
+    "fields": {
+        "student": 7,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 29,
+    "fields": {
+        "student": 7,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 30,
+    "fields": {
+        "student": 2,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 31,
+    "fields": {
+        "student": 13,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "12000.00",
+        "balance": "-11000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 32,
+    "fields": {
+        "student": 1,
+        "fee_type": 6,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 33,
+    "fields": {
+        "student": 1,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 34,
+    "fields": {
+        "student": 1,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "1000.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 35,
+    "fields": {
+        "student": 17,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 36,
+    "fields": {
+        "student": 17,
+        "fee_type": 6,
+        "total_amount": "2000.00",
+        "amount_paid": "2000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 37,
+    "fields": {
+        "student": 17,
+        "fee_type": 9,
+        "total_amount": "2500.00",
+        "amount_paid": "2500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 38,
+    "fields": {
+        "student": 17,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 39,
+    "fields": {
+        "student": 17,
+        "fee_type": 2,
+        "total_amount": "6000.00",
+        "amount_paid": "6000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 40,
+    "fields": {
+        "student": 17,
+        "fee_type": 5,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 41,
+    "fields": {
+        "student": 17,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "2500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 42,
+    "fields": {
+        "student": 17,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "3000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 43,
+    "fields": {
+        "student": 17,
+        "fee_type": 1,
+        "total_amount": "18950.00",
+        "amount_paid": "18950.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 44,
+    "fields": {
+        "student": 8,
+        "fee_type": 6,
+        "total_amount": "1700.00",
+        "amount_paid": "1700.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 45,
+    "fields": {
+        "student": 8,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 46,
+    "fields": {
+        "student": 8,
+        "fee_type": 9,
+        "total_amount": "700.00",
+        "amount_paid": "700.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 47,
+    "fields": {
+        "student": 8,
+        "fee_type": 7,
+        "total_amount": "600.00",
+        "amount_paid": "0.00",
+        "balance": "600.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 48,
+    "fields": {
+        "student": 8,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 49,
+    "fields": {
+        "student": 8,
+        "fee_type": 5,
+        "total_amount": "1500.00",
+        "amount_paid": "0.00",
+        "balance": "1500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 50,
+    "fields": {
+        "student": 8,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 51,
+    "fields": {
+        "student": 8,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 52,
+    "fields": {
+        "student": 8,
+        "fee_type": 1,
+        "total_amount": "14500.00",
+        "amount_paid": "900.00",
+        "balance": "13600.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 53,
+    "fields": {
+        "student": 4,
+        "fee_type": 6,
+        "total_amount": "1500.00",
+        "amount_paid": "1000.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 54,
+    "fields": {
+        "student": 14,
+        "fee_type": 6,
+        "total_amount": "2000.00",
+        "amount_paid": "2000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 55,
+    "fields": {
+        "student": 15,
+        "fee_type": 1,
+        "total_amount": "17000.00",
+        "amount_paid": "17000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 57,
+    "fields": {
+        "student": 15,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 58,
+    "fields": {
+        "student": 15,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 59,
+    "fields": {
+        "student": 15,
+        "fee_type": 5,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 60,
+    "fields": {
+        "student": 15,
+        "fee_type": 10,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 61,
+    "fields": {
+        "student": 15,
+        "fee_type": 2,
+        "total_amount": "5500.00",
+        "amount_paid": "0.00",
+        "balance": "5500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 62,
+    "fields": {
+        "student": 15,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 63,
+    "fields": {
+        "student": 15,
+        "fee_type": 9,
+        "total_amount": "2800.00",
+        "amount_paid": "0.00",
+        "balance": "2800.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 64,
+    "fields": {
+        "student": 15,
+        "fee_type": 6,
+        "total_amount": "2000.00",
+        "amount_paid": "0.00",
+        "balance": "2000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 65,
+    "fields": {
+        "student": 15,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 66,
+    "fields": {
+        "student": 3,
+        "fee_type": 7,
+        "total_amount": "600.00",
+        "amount_paid": "600.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 67,
+    "fields": {
+        "student": 1,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 68,
+    "fields": {
+        "student": 1,
+        "fee_type": 9,
+        "total_amount": "2000.00",
+        "amount_paid": "2000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 69,
+    "fields": {
+        "student": 1,
+        "fee_type": 7,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 70,
+    "fields": {
+        "student": 1,
+        "fee_type": 10,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 71,
+    "fields": {
+        "student": 1,
+        "fee_type": 5,
+        "total_amount": "1200.00",
+        "amount_paid": "1200.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 72,
+    "fields": {
+        "student": 1,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "2500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 73,
+    "fields": {
+        "student": 1,
+        "fee_type": 1,
+        "total_amount": "11000.00",
+        "amount_paid": "11000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 74,
+    "fields": {
+        "student": 10,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 75,
+    "fields": {
+        "student": 10,
+        "fee_type": 1,
+        "total_amount": "15000.00",
+        "amount_paid": "15000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 76,
+    "fields": {
+        "student": 10,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 77,
+    "fields": {
+        "student": 10,
+        "fee_type": 6,
+        "total_amount": "1500.00",
+        "amount_paid": "1500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 78,
+    "fields": {
+        "student": 10,
+        "fee_type": 9,
+        "total_amount": "1200.00",
+        "amount_paid": "1200.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 79,
+    "fields": {
+        "student": 10,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 80,
+    "fields": {
+        "student": 10,
+        "fee_type": 10,
+        "total_amount": "1500.00",
+        "amount_paid": "1500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 81,
+    "fields": {
+        "student": 10,
+        "fee_type": 5,
+        "total_amount": "700.00",
+        "amount_paid": "700.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 82,
+    "fields": {
+        "student": 10,
+        "fee_type": 4,
+        "total_amount": "2000.00",
+        "amount_paid": "2000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 83,
+    "fields": {
+        "student": 10,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "3000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 84,
+    "fields": {
+        "student": 16,
+        "fee_type": 2,
+        "total_amount": "5500.00",
+        "amount_paid": "300.00",
+        "balance": "5200.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 86,
+    "fields": {
+        "student": 16,
+        "fee_type": 1,
+        "total_amount": "17000.00",
+        "amount_paid": "10000.00",
+        "balance": "7000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 87,
+    "fields": {
+        "student": 16,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 88,
+    "fields": {
+        "student": 16,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 89,
+    "fields": {
+        "student": 16,
+        "fee_type": 5,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 90,
+    "fields": {
+        "student": 16,
+        "fee_type": 10,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 91,
+    "fields": {
+        "student": 16,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 92,
+    "fields": {
+        "student": 16,
+        "fee_type": 9,
+        "total_amount": "2800.00",
+        "amount_paid": "0.00",
+        "balance": "2800.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 93,
+    "fields": {
+        "student": 16,
+        "fee_type": 6,
+        "total_amount": "2000.00",
+        "amount_paid": "1000.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 94,
+    "fields": {
+        "student": 16,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 95,
+    "fields": {
+        "student": 4,
+        "fee_type": 1,
+        "total_amount": "15000.00",
+        "amount_paid": "15000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 96,
+    "fields": {
+        "student": 4,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 97,
+    "fields": {
+        "student": 4,
+        "fee_type": 9,
+        "total_amount": "1200.00",
+        "amount_paid": "1200.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 98,
+    "fields": {
+        "student": 4,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 99,
+    "fields": {
+        "student": 4,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "4000.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 100,
+    "fields": {
+        "student": 4,
+        "fee_type": 10,
+        "total_amount": "1500.00",
+        "amount_paid": "0.00",
+        "balance": "1500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 101,
+    "fields": {
+        "student": 4,
+        "fee_type": 5,
+        "total_amount": "700.00",
+        "amount_paid": "0.00",
+        "balance": "700.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 102,
+    "fields": {
+        "student": 4,
+        "fee_type": 4,
+        "total_amount": "2000.00",
+        "amount_paid": "0.00",
+        "balance": "2000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 103,
+    "fields": {
+        "student": 4,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 104,
+    "fields": {
+        "student": 9,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 105,
+    "fields": {
+        "student": 9,
+        "fee_type": 1,
+        "total_amount": "15000.00",
+        "amount_paid": "13579.00",
+        "balance": "1421.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 106,
+    "fields": {
+        "student": 9,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 107,
+    "fields": {
+        "student": 9,
+        "fee_type": 6,
+        "total_amount": "1500.00",
+        "amount_paid": "0.00",
+        "balance": "1500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 108,
+    "fields": {
+        "student": 9,
+        "fee_type": 9,
+        "total_amount": "1200.00",
+        "amount_paid": "0.00",
+        "balance": "1200.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 109,
+    "fields": {
+        "student": 9,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "0.00",
+        "balance": "5000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 110,
+    "fields": {
+        "student": 9,
+        "fee_type": 10,
+        "total_amount": "1500.00",
+        "amount_paid": "0.00",
+        "balance": "1500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 111,
+    "fields": {
+        "student": 9,
+        "fee_type": 5,
+        "total_amount": "700.00",
+        "amount_paid": "0.00",
+        "balance": "700.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 112,
+    "fields": {
+        "student": 9,
+        "fee_type": 4,
+        "total_amount": "2000.00",
+        "amount_paid": "0.00",
+        "balance": "2000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 113,
+    "fields": {
+        "student": 9,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 114,
+    "fields": {
+        "student": 11,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "400.00",
+        "balance": "2100.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 115,
+    "fields": {
+        "student": 11,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 116,
+    "fields": {
+        "student": 11,
+        "fee_type": 6,
+        "total_amount": "1800.00",
+        "amount_paid": "0.00",
+        "balance": "1800.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 117,
+    "fields": {
+        "student": 11,
+        "fee_type": 9,
+        "total_amount": "2000.00",
+        "amount_paid": "0.00",
+        "balance": "2000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 118,
+    "fields": {
+        "student": 11,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 119,
+    "fields": {
+        "student": 11,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "0.00",
+        "balance": "5000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 120,
+    "fields": {
+        "student": 11,
+        "fee_type": 10,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 121,
+    "fields": {
+        "student": 11,
+        "fee_type": 5,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 122,
+    "fields": {
+        "student": 11,
+        "fee_type": 3,
+        "total_amount": "1600.00",
+        "amount_paid": "0.00",
+        "balance": "1600.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 123,
+    "fields": {
+        "student": 11,
+        "fee_type": 1,
+        "total_amount": "15500.00",
+        "amount_paid": "6700.00",
+        "balance": "8800.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 124,
+    "fields": {
+        "student": 12,
+        "fee_type": 1,
+        "total_amount": "15500.00",
+        "amount_paid": "4400.00",
+        "balance": "11100.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 125,
+    "fields": {
+        "student": 12,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 126,
+    "fields": {
+        "student": 12,
+        "fee_type": 6,
+        "total_amount": "1800.00",
+        "amount_paid": "1800.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 127,
+    "fields": {
+        "student": 12,
+        "fee_type": 9,
+        "total_amount": "2000.00",
+        "amount_paid": "2000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 128,
+    "fields": {
+        "student": 12,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 129,
+    "fields": {
+        "student": 12,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 130,
+    "fields": {
+        "student": 12,
+        "fee_type": 10,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 131,
+    "fields": {
+        "student": 12,
+        "fee_type": 5,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 132,
+    "fields": {
+        "student": 12,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 133,
+    "fields": {
+        "student": 12,
+        "fee_type": 3,
+        "total_amount": "1600.00",
+        "amount_paid": "0.00",
+        "balance": "1600.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 134,
+    "fields": {
+        "student": 2,
+        "fee_type": 6,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 135,
+    "fields": {
+        "student": 2,
+        "fee_type": 7,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 136,
+    "fields": {
+        "student": 2,
+        "fee_type": 10,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 137,
+    "fields": {
+        "student": 2,
+        "fee_type": 5,
+        "total_amount": "1200.00",
+        "amount_paid": "1200.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 138,
+    "fields": {
+        "student": 2,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "2500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 139,
+    "fields": {
+        "student": 2,
+        "fee_type": 1,
+        "total_amount": "11000.00",
+        "amount_paid": "11000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 140,
+    "fields": {
+        "student": 5,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 141,
+    "fields": {
+        "student": 5,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 142,
+    "fields": {
+        "student": 5,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 143,
+    "fields": {
+        "student": 5,
+        "fee_type": 6,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 144,
+    "fields": {
+        "student": 5,
+        "fee_type": 9,
+        "total_amount": "2000.00",
+        "amount_paid": "2000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 145,
+    "fields": {
+        "student": 5,
+        "fee_type": 7,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 146,
+    "fields": {
+        "student": 5,
+        "fee_type": 10,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 147,
+    "fields": {
+        "student": 5,
+        "fee_type": 5,
+        "total_amount": "1200.00",
+        "amount_paid": "0.00",
+        "balance": "1200.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 148,
+    "fields": {
+        "student": 5,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 149,
+    "fields": {
+        "student": 5,
+        "fee_type": 1,
+        "total_amount": "11000.00",
+        "amount_paid": "4000.00",
+        "balance": "7000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 150,
+    "fields": {
+        "student": 6,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 151,
+    "fields": {
+        "student": 6,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "3300.00",
+        "balance": "200.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 152,
+    "fields": {
+        "student": 6,
+        "fee_type": 8,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 153,
+    "fields": {
+        "student": 6,
+        "fee_type": 6,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 154,
+    "fields": {
+        "student": 6,
+        "fee_type": 9,
+        "total_amount": "2000.00",
+        "amount_paid": "2000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 155,
+    "fields": {
+        "student": 6,
+        "fee_type": 7,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 156,
+    "fields": {
+        "student": 6,
+        "fee_type": 10,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 157,
+    "fields": {
+        "student": 6,
+        "fee_type": 5,
+        "total_amount": "1200.00",
+        "amount_paid": "1200.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 158,
+    "fields": {
+        "student": 6,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "2500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 159,
+    "fields": {
+        "student": 6,
+        "fee_type": 1,
+        "total_amount": "11000.00",
+        "amount_paid": "11000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 160,
+    "fields": {
+        "student": 13,
+        "fee_type": 6,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 161,
+    "fields": {
+        "student": 13,
+        "fee_type": 9,
+        "total_amount": "2700.00",
+        "amount_paid": "0.00",
+        "balance": "2700.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 162,
+    "fields": {
+        "student": 13,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 163,
+    "fields": {
+        "student": 13,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "0.00",
+        "balance": "5000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 164,
+    "fields": {
+        "student": 13,
+        "fee_type": 10,
+        "total_amount": "2800.00",
+        "amount_paid": "0.00",
+        "balance": "2800.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 165,
+    "fields": {
+        "student": 13,
+        "fee_type": 5,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 166,
+    "fields": {
+        "student": 13,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 167,
+    "fields": {
+        "student": 13,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 168,
+    "fields": {
+        "student": 13,
+        "fee_type": 1,
+        "total_amount": "16800.00",
+        "amount_paid": "0.00",
+        "balance": "16800.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 170,
+    "fields": {
+        "student": 14,
+        "fee_type": 1,
+        "total_amount": "17000.00",
+        "amount_paid": "12310.00",
+        "balance": "4690.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 171,
+    "fields": {
+        "student": 14,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 172,
+    "fields": {
+        "student": 14,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 173,
+    "fields": {
+        "student": 14,
+        "fee_type": 5,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 174,
+    "fields": {
+        "student": 14,
+        "fee_type": 10,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 175,
+    "fields": {
+        "student": 14,
+        "fee_type": 2,
+        "total_amount": "5500.00",
+        "amount_paid": "5500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 176,
+    "fields": {
+        "student": 14,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 177,
+    "fields": {
+        "student": 14,
+        "fee_type": 9,
+        "total_amount": "2800.00",
+        "amount_paid": "2800.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 178,
+    "fields": {
+        "student": 14,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 179,
+    "fields": {
+        "student": 18,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 180,
+    "fields": {
+        "student": 18,
+        "fee_type": 6,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 181,
+    "fields": {
+        "student": 18,
+        "fee_type": 9,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 182,
+    "fields": {
+        "student": 18,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 183,
+    "fields": {
+        "student": 18,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "1198.00",
+        "balance": "3802.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 184,
+    "fields": {
+        "student": 18,
+        "fee_type": 10,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 185,
+    "fields": {
+        "student": 18,
+        "fee_type": 5,
+        "total_amount": "1200.00",
+        "amount_paid": "0.00",
+        "balance": "1200.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 186,
+    "fields": {
+        "student": 18,
+        "fee_type": 4,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 187,
+    "fields": {
+        "student": 18,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 188,
+    "fields": {
+        "student": 18,
+        "fee_type": 1,
+        "total_amount": "18500.00",
+        "amount_paid": "0.00",
+        "balance": "18500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 189,
+    "fields": {
+        "student": 19,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 190,
+    "fields": {
+        "student": 19,
+        "fee_type": 6,
+        "total_amount": "2000.00",
+        "amount_paid": "0.00",
+        "balance": "2000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 191,
+    "fields": {
+        "student": 19,
+        "fee_type": 9,
+        "total_amount": "2500.00",
+        "amount_paid": "2500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 192,
+    "fields": {
+        "student": 19,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 193,
+    "fields": {
+        "student": 19,
+        "fee_type": 2,
+        "total_amount": "6000.00",
+        "amount_paid": "5550.00",
+        "balance": "450.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 194,
+    "fields": {
+        "student": 19,
+        "fee_type": 10,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 195,
+    "fields": {
+        "student": 19,
+        "fee_type": 5,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 196,
+    "fields": {
+        "student": 19,
+        "fee_type": 4,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 197,
+    "fields": {
+        "student": 19,
+        "fee_type": 3,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 198,
+    "fields": {
+        "student": 19,
+        "fee_type": 1,
+        "total_amount": "18950.00",
+        "amount_paid": "18950.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 199,
+    "fields": {
+        "student": 20,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "0.00",
+        "balance": "1000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 200,
+    "fields": {
+        "student": 20,
+        "fee_type": 6,
+        "total_amount": "2500.00",
+        "amount_paid": "0.00",
+        "balance": "2500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 201,
+    "fields": {
+        "student": 20,
+        "fee_type": 9,
+        "total_amount": "3000.00",
+        "amount_paid": "0.00",
+        "balance": "3000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 202,
+    "fields": {
+        "student": 20,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "0.00",
+        "balance": "500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 203,
+    "fields": {
+        "student": 20,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "0.00",
+        "balance": "5000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 204,
+    "fields": {
+        "student": 20,
+        "fee_type": 10,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 205,
+    "fields": {
+        "student": 20,
+        "fee_type": 5,
+        "total_amount": "1200.00",
+        "amount_paid": "0.00",
+        "balance": "1200.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 206,
+    "fields": {
+        "student": 20,
+        "fee_type": 4,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 207,
+    "fields": {
+        "student": 20,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 208,
+    "fields": {
+        "student": 20,
+        "fee_type": 1,
+        "total_amount": "18000.00",
+        "amount_paid": "12000.00",
+        "balance": "6000.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 209,
+    "fields": {
+        "student": 21,
+        "fee_type": 8,
+        "total_amount": "1000.00",
+        "amount_paid": "1000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 210,
+    "fields": {
+        "student": 21,
+        "fee_type": 6,
+        "total_amount": "2500.00",
+        "amount_paid": "2500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 211,
+    "fields": {
+        "student": 21,
+        "fee_type": 9,
+        "total_amount": "3000.00",
+        "amount_paid": "3000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 212,
+    "fields": {
+        "student": 21,
+        "fee_type": 7,
+        "total_amount": "500.00",
+        "amount_paid": "500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 213,
+    "fields": {
+        "student": 21,
+        "fee_type": 2,
+        "total_amount": "5000.00",
+        "amount_paid": "5000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 214,
+    "fields": {
+        "student": 21,
+        "fee_type": 10,
+        "total_amount": "3500.00",
+        "amount_paid": "3500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 215,
+    "fields": {
+        "student": 21,
+        "fee_type": 5,
+        "total_amount": "1200.00",
+        "amount_paid": "1000.00",
+        "balance": "200.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 216,
+    "fields": {
+        "student": 21,
+        "fee_type": 4,
+        "total_amount": "3500.00",
+        "amount_paid": "3500.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 217,
+    "fields": {
+        "student": 21,
+        "fee_type": 3,
+        "total_amount": "3500.00",
+        "amount_paid": "0.00",
+        "balance": "3500.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 218,
+    "fields": {
+        "student": 21,
+        "fee_type": 1,
+        "total_amount": "18000.00",
+        "amount_paid": "18000.00",
+        "balance": "0.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 219,
+    "fields": {
+        "student": 1,
+        "fee_type": 12,
+        "total_amount": "7900.00",
+        "amount_paid": "0.00",
+        "balance": "7900.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 220,
+    "fields": {
+        "student": 2,
+        "fee_type": 12,
+        "total_amount": "7900.00",
+        "amount_paid": "0.00",
+        "balance": "7900.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 221,
+    "fields": {
+        "student": 5,
+        "fee_type": 12,
+        "total_amount": "7900.00",
+        "amount_paid": "0.00",
+        "balance": "7900.00"
+    }
+},
+{
+    "model": "accountant.studentfee",
+    "pk": 222,
+    "fields": {
+        "student": 6,
+        "fee_type": 12,
+        "total_amount": "7900.00",
+        "amount_paid": "0.00",
+        "balance": "7900.00"
+    }
+}
+]
